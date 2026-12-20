@@ -1,0 +1,4165 @@
+{
+  "schema_version": "3.0",
+  "front": "Wave 8 Front 43 (R3) -- Multi-Observatory LISA DWD Orbital Decay with 9-CCD Gaia DR4 AF->G Integration",
+  "monte_carlo_config": {
+    "method": "Local multi-start analytic-Jacobian trust-region least_squares on 30-day block sign-flip residuals with per-replica profile-inverted coverage (Delta_j(p_true) <= 1)",
+    "block_days": 30.0,
+    "n_null": 300,
+    "n_inj": 100,
+    "n_j0643_power_per_p": 150,
+    "base_seed": 20261221
+  },
+  "block_width_sensitivity_7d_90d": {
+    "ZTF_J0722_1839": {
+      "block_7d": {
+        "null_exceed": 0,
+        "null_p95_dchi2": 3.207,
+        "null_max_dchi2": 4.996,
+        "profile_coverage": 0.66
+      },
+      "block_90d": {
+        "null_exceed": 0,
+        "null_p95_dchi2": 2.979,
+        "null_max_dchi2": 5.312,
+        "profile_coverage": 0.69
+      }
+    },
+    "ZTF_J1749_0924": {
+      "block_7d": {
+        "null_exceed": 0,
+        "null_p95_dchi2": 5.175,
+        "null_max_dchi2": 9.823,
+        "profile_coverage": 0.75
+      },
+      "block_90d": {
+        "null_exceed": 0,
+        "null_p95_dchi2": 5.021,
+        "null_max_dchi2": 8.896,
+        "profile_coverage": 0.72
+      }
+    },
+    "ZTF_J0538_1953": {
+      "block_7d": {
+        "null_exceed": 0,
+        "null_p95_dchi2": 2.605,
+        "null_max_dchi2": 6.217,
+        "profile_coverage": 0.87
+      },
+      "block_90d": {
+        "null_exceed": 0,
+        "null_p95_dchi2": 4.172,
+        "null_max_dchi2": 10.255,
+        "profile_coverage": 0.84
+      }
+    }
+  },
+  "benchmarks": {
+    "ZTF_J1539_5027": {
+      "measured_e12": -23.6689,
+      "err_e12": 0.0277,
+      "lit_e12": -23.73,
+      "lit_err_e12": 0.05,
+      "lit_ref": "Burdge+2019 (Nature 571, 528)",
+      "z_score": 1.07,
+      "rel_diff_pct": 0.26,
+      "pass": true
+    },
+    "SDSS_J0651_2844": {
+      "measured_e12": -9.0402,
+      "err_e12": 0.1461,
+      "lit_e12": -9.2,
+      "lit_err_e12": 0.06,
+      "lit_ref": "Brown, Parmar & Kilic (Dec 2026, arXiv:2612.25616 global RV excl. ep. 4; Hermes+2012 -9.8+/-2.8)",
+      "z_score": 1.01,
+      "rel_diff_pct": 1.74,
+      "pass": true
+    },
+    "PTF_J0533_0209": {
+      "measured_e12": -3.573,
+      "err_e12": 1.1554,
+      "lit_e12": -3.94,
+      "lit_err_e12": 0.8,
+      "lit_ref": "Burdge+2019b (ApJL 886, L12)",
+      "z_score": 0.26,
+      "rel_diff_pct": 9.31,
+      "pass": true
+    },
+    "Gaia22ayj": {
+      "measured_e12": 2.7223,
+      "err_e12": 0.2525,
+      "lit_e12": 2.89,
+      "lit_err_e12": 0.12,
+      "lit_ref": "Rodriguez+2025 (6-yr ZTF only)",
+      "z_score": -0.6,
+      "rel_diff_pct": 5.8,
+      "pass": true
+    }
+  },
+  "benchmarks_pass": true,
+  "j0538_out_of_sample_cmo2025": {
+    "retrospective_note": "The 8 CMO 2025 minima are external to the photometric fit but evaluated retrospectively (already inspected in R1). The primary justification for AF->G is the physical 9-CCD construction of Gaia g_flux and its archive fit improvement (raw chi2 1324.56 vs 1339.23); CMO strongly rejects the global 4.4 s mode (-9.548) while discriminating weakly among solutions near -8.6.",
+    "afg_9ccd_primary": {
+      "pd_e12": -8.6071,
+      "cmo_chi2_0free_8dof": 8.857,
+      "cmo_chi2_1shift_7dof": 5.248,
+      "cmo_rchi2_7dof": 0.75,
+      "cmo_weighted_shift_s": -0.432,
+      "cmo_resids_s": [
+        -2.468,
+        -3.862,
+        -0.766,
+        -0.67,
+        -0.457,
+        -0.71,
+        0.288,
+        0.336
+      ],
+      "hipercam_t0_resid_s": -1.055,
+      "archive_raw_chi2": 1324.56
+    },
+    "ztf_dr4_afg_only": {
+      "pd_e12": -8.7913,
+      "cmo_chi2_0free_8dof": 13.763,
+      "cmo_chi2_1shift_7dof": 12.378,
+      "cmo_rchi2_7dof": 1.768,
+      "cmo_weighted_shift_s": 0.268,
+      "cmo_resids_s": [
+        -2.378,
+        -3.771,
+        -0.382,
+        -0.209,
+        0.094,
+        -0.089,
+        1.445,
+        1.52
+      ],
+      "hipercam_t0_resid_s": -1.438
+    },
+    "legacy_4p4s_global_mode": {
+      "pd_e12": -9.5477,
+      "cmo_chi2_0free_8dof": 219.243,
+      "cmo_chi2_1shift_7dof": 71.569,
+      "cmo_rchi2_7dof": 10.224,
+      "cmo_weighted_shift_s": 2.764,
+      "cmo_resids_s": [
+        -2.196,
+        -3.583,
+        0.907,
+        1.37,
+        2.02,
+        2.102,
+        5.696,
+        5.876
+      ],
+      "hipercam_t0_resid_s": -2.193,
+      "archive_raw_chi2": 1339.23
+    },
+    "legacy_4p4s_secondary_mode": {
+      "pd_e12": -8.5302,
+      "cmo_chi2_0free_8dof": 9.163,
+      "cmo_chi2_1shift_7dof": 3.854,
+      "cmo_rchi2_7dof": 0.551,
+      "cmo_weighted_shift_s": -0.524,
+      "cmo_resids_s": [
+        -2.398,
+        -3.793,
+        -0.77,
+        -0.694,
+        -0.506,
+        -0.778,
+        0.066,
+        0.106
+      ],
+      "hipercam_t0_resid_s": -1.281,
+      "internal_archive_dchi2_vs_global": 2.436
+    },
+    "cmo_8minima_only_wls_pd_e12": -9.146,
+    "cmo_8minima_only_wls_err_e12": 3.165,
+    "cmo_published_eq2_pd_e12": -11.6,
+    "cmo_published_eq2_err_e12": 2.2,
+    "cmo_minima_table3": [
+      {
+        "bjd_tdb": 2460416.235836,
+        "err_days": 3.01e-05,
+        "oc_pub_days": -3.107e-05,
+        "epoch": -25327
+      },
+      {
+        "bjd_tdb": 2460417.2388316,
+        "err_days": 4.29e-05,
+        "oc_pub_days": -4.706e-05,
+        "epoch": -25227
+      },
+      {
+        "bjd_tdb": 2460584.4810329,
+        "err_days": 7.5e-06,
+        "oc_pub_days": -1.094e-05,
+        "epoch": -8553
+      },
+      {
+        "bjd_tdb": 2460624.4410153,
+        "err_days": 6.9e-06,
+        "oc_pub_days": 2.9e-07,
+        "epoch": -4569
+      },
+      {
+        "bjd_tdb": 2460670.2686151,
+        "err_days": 7.4e-06,
+        "oc_pub_days": 1.5e-07,
+        "epoch": 0
+      },
+      {
+        "bjd_tdb": 2460704.2907625,
+        "err_days": 4.6e-06,
+        "oc_pub_days": -5.94e-06,
+        "epoch": 3392
+      },
+      {
+        "bjd_tdb": 2460941.5029679,
+        "err_days": 7.6e-06,
+        "oc_pub_days": -4.393e-05,
+        "epoch": 27042
+      },
+      {
+        "bjd_tdb": 2460952.5561528,
+        "err_days": 6.9e-06,
+        "oc_pub_days": -4.686e-05,
+        "epoch": 28144
+      }
+    ]
+  },
+  "clock_ablations": {
+    "j1539_standard_tdb_tai": {
+      "chi2": 1564.78,
+      "pd_e12": -23.669
+    },
+    "j1539_dr4_tcb_uncorrected": {
+      "chi2": 1573.08,
+      "pd_e12": -23.67
+    },
+    "j1539_ps1_utc_wrong": {
+      "chi2": 1589.74,
+      "pd_e12": -23.413
+    },
+    "j0722_standard_tdb_tai": {
+      "chi2": 1224.44,
+      "pd_e12": -2.917
+    },
+    "j0722_dr4_tcb_uncorrected": {
+      "chi2": 1317.92,
+      "pd_e12": -3.598
+    },
+    "j0722_ps1_utc_wrong": {
+      "chi2": 1277.2,
+      "pd_e12": -1.783
+    },
+    "j0722_ps1_start_wrong": {
+      "chi2": 1249.43,
+      "pd_e12": -2.237
+    },
+    "dr4_only_tcb_penalties_by_target": {
+      "ZTF_J0722_1839": 335.9,
+      "ZTF_J0643_0318": 162.35,
+      "SDSS_J0651_2844": 49.87,
+      "ZTF_J0538_1953": 27.42,
+      "ZTF_J1539_5027": 8.31
+    },
+    "dr4_tcb_uncorrected_penalty_dchi2_5bin_total": 583.85,
+    "j0722_full_refit_tcb_penalty_dchi2": 93.48,
+    "ps1_utc_vs_tai_penalty_dchi2_j1539": 24.96,
+    "ps1_utc_vs_tai_penalty_dchi2_j0722": 52.76,
+    "ps1_start_vs_mid_penalty_dchi2_j0722": 24.99,
+    "afg_flux_reconstruction_max_rel_err": 9.901928e-08,
+    "bjd_erfa_validation": {
+      "grid_calendar_range_utc": "2009-06-18 to 2025-11-21",
+      "global_max_rms_grid_ms": 26.37,
+      "global_max_rms_real_ms": 32.34,
+      "global_max_abs_real_ms": 74.91,
+      "max_abs_pdot_shift_s_per_s": 3.21e-15,
+      "max_pdot_shift_frac_of_sigma_pct": 1.06
+    }
+  },
+  "population_gr_consistency": {
+    "framing_note": "Population-level consistency with point-mass GR quadrupole scaling; Burdge+2020 masses combine eclipse geometry with mass-radius relations (not independent RV dynamical masses), while J1539/J0533 literature masses incorporate chirp priors.",
+    "all_8_detached": {
+      "n_systems": 8,
+      "systems": [
+        "ZTF_J0722_1839",
+        "ZTF_J2029_1534",
+        "ZTF_J1749_0924",
+        "ZTF_J1901_5309",
+        "ZTF_J0538_1953",
+        "ZTF_J1539_5027",
+        "SDSS_J0651_2844",
+        "PTF_J0533_0209"
+      ],
+      "slope_measured": -1.69604,
+      "slope_err": 0.08002,
+      "slope_gr_exact": -1.66667,
+      "z_vs_gr": -0.367,
+      "z_vs_flat": 21.19,
+      "chi2": 2.005,
+      "dof": 6
+    },
+    "excl_j1539_7": {
+      "n_systems": 7,
+      "systems": [
+        "ZTF_J0722_1839",
+        "ZTF_J2029_1534",
+        "ZTF_J1749_0924",
+        "ZTF_J1901_5309",
+        "ZTF_J0538_1953",
+        "SDSS_J0651_2844",
+        "PTF_J0533_0209"
+      ],
+      "slope_measured": -1.83782,
+      "slope_err": 0.1376,
+      "slope_gr_exact": -1.66667,
+      "z_vs_gr": -1.244,
+      "z_vs_flat": 13.36,
+      "chi2": 0.401,
+      "dof": 5
+    },
+    "noncircular_5_systems": {
+      "n_systems": 5,
+      "systems": [
+        "ZTF_J0722_1839",
+        "ZTF_J2029_1534",
+        "ZTF_J1749_0924",
+        "ZTF_J1901_5309",
+        "ZTF_J0538_1953"
+      ],
+      "slope_measured": -1.83196,
+      "slope_err": 0.20949,
+      "slope_gr_exact": -1.66667,
+      "z_vs_gr": -0.789,
+      "z_vs_flat": 8.75,
+      "chi2": 0.333,
+      "dof": 3
+    },
+    "fixed_gr_normalization_chi2_8": 10.825,
+    "fixed_gr_normalization_chi2_5": 2.133,
+    "max_kinematic_frac_of_obs": 0.00035724,
+    "max_kinematic_frac_of_gr": 0.00038281
+  },
+  "archive_provenance_summary": {
+    "total_final_observations_full": {
+      "ztf": 13996,
+      "gaia_dr4": 699,
+      "ps1": 323,
+      "grand_total": 15018
+    },
+    "may2015_obmt_affected_total": 0,
+    "afg_max_rel_err_all10": 9.901928e-08,
+    "esa_renorm_credits": "ESA/Gaia/DPAC/CU5 (Saad Ahmed & Dafydd Wyn Evans; D. W. Evans et al., Gaia Data Release 4: Photometric calibrations and catalogue)"
+  },
+  "targets": {
+    "ZTF_J0722_1839": {
+      "name": "ZTF J0722-1839",
+      "role": "NOVEL_PRIMARY",
+      "mode": "eclipse",
+      "n_facilities": 3,
+      "facility_counts": {
+        "ztf": 678,
+        "dr4": 102,
+        "ps1": 29
+      },
+      "dr4_afg_reconstruction": {
+        "n_transits": 102,
+        "n_af_ccds": 893,
+        "af_to_g_max_rel_err": 5.83799e-08
+      },
+      "geom_ztf_blind": [
+        0.0483,
+        0.0003,
+        0.0574,
+        0.0323
+      ],
+      "ztf_only": {
+        "N": 678,
+        "span_yr": 7.5711,
+        "tref_bjd": 2458277.4701247085,
+        "P_s_fit": 1422.548735255,
+        "f0_d": 60.73605624800483,
+        "ph0": 0.8194787439499037,
+        "f0_zero_d": 60.73606999978302,
+        "ph0_zero": 0.8240031100359515,
+        "pd_e12": -3.0304,
+        "sig_lo_e12": 1.0141,
+        "sig_hi_e12": 0.9799,
+        "sig_sym_e12": 0.997,
+        "dchi2_vs_0": 10.204,
+        "sqrt_delta": 3.194,
+        "chi2_min": 1116.027,
+        "chi2_zero": 1133.281,
+        "dof": 660,
+        "rchi2": 1.6909,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.31802,
+        "mc_gw_eq_lo": 0.06644,
+        "mc_gw_eq_hi": 0.06014
+      },
+      "ztf_dr4": {
+        "N": 780,
+        "span_yr": 11.0796,
+        "tref_bjd": 2458277.4701247085,
+        "P_s_fit": 1422.548763102,
+        "f0_d": 60.73605505906912,
+        "ph0": 0.8187187246763276,
+        "f0_zero_d": 60.736065043921016,
+        "ph0_zero": 0.8170434053605786,
+        "pd_e12": -3.2355,
+        "sig_lo_e12": 0.3241,
+        "sig_hi_e12": 0.3222,
+        "sig_sym_e12": 0.3231,
+        "dchi2_vs_0": 97.928,
+        "sqrt_delta": 9.896,
+        "chi2_min": 1192.26,
+        "chi2_zero": 1346.699,
+        "dof": 756,
+        "rchi2": 1.5771,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.33076,
+        "mc_gw_eq_lo": 0.02018,
+        "mc_gw_eq_hi": 0.0195
+      },
+      "full": {
+        "N": 809,
+        "span_yr": 14.7436,
+        "tref_bjd": 2458277.4701247085,
+        "P_s_fit": 1422.548738756,
+        "f0_d": 60.736056098560624,
+        "ph0": 0.8185717867024163,
+        "f0_zero_d": 60.73606389407386,
+        "ph0_zero": 0.8158529607608072,
+        "pd_e12": -2.9166,
+        "sig_lo_e12": 0.2029,
+        "sig_hi_e12": 0.2019,
+        "sig_sym_e12": 0.2024,
+        "dchi2_vs_0": 136.215,
+        "sqrt_delta": 11.671,
+        "chi2_min": 1224.445,
+        "chi2_zero": 1438.55,
+        "dof": 779,
+        "rchi2": 1.5718,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": 874.66,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            3.815339235704307e-13,
+            2.1244778781302912e-11,
+            4.413398271618419e-20
+          ],
+          [
+            2.124477878130292e-11,
+            8.170437505404647e-07,
+            -1.0868029605039983e-16
+          ],
+          [
+            4.413398271618421e-20,
+            -1.0868029605039983e-16,
+            4.26283966509969e-26
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 0.61768,
+          "sigma_ph0_s_h10": 1.28585,
+          "sigma_pd_1e12_h10": 0.20647,
+          "sigma_pd_1e12_h20": 0.20645,
+          "max_step_halving_rel_diff": 0.00045
+        },
+        "mc_gw_eq": 0.31079,
+        "mc_gw_eq_lo": 0.0131,
+        "mc_gw_eq_hi": 0.0128
+      },
+      "external_t0_check": {
+        "instrument": "NTT/ULTRACAM",
+        "t0_mjd_bjd": 58874.1823868,
+        "t0_err_s": 0.09504,
+        "primary_diff_s": -710.136,
+        "secondary_diff_s": 1.138,
+        "nearest_eclipse_diff_s": 1.138,
+        "p_half_swap_used": true,
+        "citation": "Burdge et al. 2020 (ApJ 905, 32, Table 3; arXiv:2009.02567)",
+        "notes": "Near-equal-depth twin DWD; primary/secondary identification can swap by P/2 between bands/templates; both primary and P/2 residuals reported."
+      },
+      "physics": {
+        "galactic_l_deg": 232.993,
+        "galactic_b_deg": -1.86,
+        "dr4_plx_raw_mas": 0.8442,
+        "dr4_plx_err_mas": 0.1639,
+        "dr4_plx_bias_mas": -0.047,
+        "dr4_plx_corr_mas": 0.8912,
+        "dr4_plx_snr": 5.44,
+        "d_dr4_invplx_kpc": 1.122,
+        "d_adopted_kpc": 0.928,
+        "d_adopted_err_kpc": 0.027,
+        "dr4_ruwe": 0.9738,
+        "dr4_aen_mas": 0.0,
+        "dr4_ipd_multi_peak": 0,
+        "dr4_pm_mas_yr": 7.487,
+        "pd_shklovskii_e16": 1.798,
+        "pd_galactic_e16": -0.234,
+        "pd_kinematic_total_e16": 1.563,
+        "pd_kinematic_invplx_e16": 1.915,
+        "kinematic_frac_of_obs": 5.3603e-05,
+        "kinematic_frac_of_gr": 5.4379e-05,
+        "mc_model": 0.30812,
+        "mc_model_err": 0.02139,
+        "pd_gr_model_e12": -2.8749,
+        "pd_gr_model_err_e12": 0.3326,
+        "kappa_tidal_resid": 0.0145,
+        "kappa_tidal_err": 0.1369,
+        "lisa_4yr": {
+          "convention": "Two-channel sky- and polarization-averaged unilateral PSD S_n (Robson+2019 Eqs. 9-18, low-f 3/10): h_c = A*sqrt(4*f*T*F_i), rho = h_c/sqrt(f*S_n).",
+          "uncertainty_note": "Illustrative quadrature combining adopted distance error, (5/3)*sigma(M_c,eq), and a unilateral 1-degree inclination sensitivity (not a full joint posterior).",
+          "f_gw_mHz": 1.4059,
+          "A_gw_eq_1e23": 11.461,
+          "h_c_4yr_2ch": 4.8287e-20,
+          "h_noise_lisa": 4.8202e-21,
+          "snr_4yr_2ch_mc_eq": 10.02,
+          "snr_4yr_2ch_mc_eq_sens_err": 0.75,
+          "snr_4yr_2ch_mc_model": 9.87,
+          "snr_4yr_2ch_d_dr4": 8.28,
+          "mc_eq_Msun": 0.31079
+        }
+      },
+      "sensitivity": {
+        "exposure_model_ablation": {
+          "template_used": "eclipse",
+          "afg_9ccd_primary_e12": -2.9166,
+          "afg_clean_af1_9_flags_e12": -2.94,
+          "legacy_4p4s_local_e12": -3.075,
+          "ccd_individual_gccd_e12": -2.515
+        },
+        "free_eclipse_geometry_slsqp": {
+          "pd_e12": -2.941,
+          "chi2": 1198.55,
+          "geom": [
+            0.0509,
+            0.0,
+            0.0559,
+            0.0
+          ]
+        },
+        "free_eclipse_geometry_rival_slsqp": null,
+        "extra_sin2phi_pd_e12": -2.914,
+        "fourier_k4_check": {
+          "pd_e12": -4.022,
+          "sig_sym_e12": 1.0341,
+          "sqrt_delta": 3.626,
+          "rchi2": 2.9919
+        },
+        "chromatic_and_cut_checks": {
+          "ztf_zg_plus_dr4_ps1_e12": -2.67,
+          "ztf_zr_plus_dr4_ps1_e12": -3.045,
+          "ps1_per_filter_separate_e12": -3.265,
+          "ztf_plus_ps1_no_dr4_e12": -2.95,
+          "ztf_flux_cap_1p35_e12": -2.918,
+          "ztf_no_flux_cap_e12": -2.917
+        },
+        "jackknife": {
+          "ps1_loo_pd_e12": [
+            -3.183,
+            -2.916,
+            -3.135,
+            -2.928,
+            -2.937
+          ],
+          "dr4_loo_top5_pd_e12": [
+            -2.926,
+            -2.916,
+            -2.92,
+            -2.916,
+            -2.915
+          ],
+          "ztf_leave_season_out_pd_e12": {
+            "drop_2018_19": -2.847,
+            "drop_2020_21": -2.937,
+            "drop_2022_23": -2.839,
+            "drop_2024_26": -2.998
+          },
+          "ps1_loo_all_rows_tested": false,
+          "ps1_most_influential_row": {
+            "row_idx": 16,
+            "bjd_tdb": 2455947.87025,
+            "norm_flux": 0.59318,
+            "pd_without_row_e12": -3.183,
+            "abs_shift_e12": 0.2664
+          }
+        }
+      },
+      "monte_carlo": {
+        "method": "Local multi-start analytic-Jacobian trust-region least_squares with 30-day block sign-flip residuals and per-replica profile-inverted coverage (Delta_j(p_true) <= 1)",
+        "block_days": 30.0,
+        "n_null": 300,
+        "n_inj": 100,
+        "data_matched_pd_e12": -2.91657,
+        "data_matched_dchi2": 136.215,
+        "data_vs_primary_pd_diff_e12": 3e-05,
+        "data_vs_primary_dchi2_diff": 0.0,
+        "null_exceed_obs_count": 0,
+        "null_p_rank": 0.003322,
+        "null_ul95": 0.009936,
+        "null_p95_dchi2": 3.659,
+        "null_max_dchi2": 7.104,
+        "null_max_sqrt_delta": 2.665,
+        "null_ge_9_count": 0,
+        "null_pd_q025_e12": -0.4556,
+        "null_pd_q975_e12": 0.1879,
+        "inj_pd_true_e12": -2.9166,
+        "inj_pd_q16_e12": -3.0845,
+        "inj_pd_median_e12": -2.927,
+        "inj_pd_q84_e12": -2.7432,
+        "inj_emp_sig_lo_from_med_e12": 0.1575,
+        "inj_emp_sig_hi_from_med_e12": 0.1838,
+        "inj_bias_e12": -0.0104,
+        "inj_profile_inverted_coverage": 0.74,
+        "inj_profile_inverted_covered_count": 74,
+        "inj_median_sqrt_delta": 11.88,
+        "inj_frac_ge_9": 1.0,
+        "scope_note": "Local multi-start calibration for fixed ZTF template and mode neighborhoods; sqrt(Delta_0) is not a global Gaussian significance, and empirical tail calibration is bounded by N=300 nulls (p_rank >= 1/301, UL95 >= 0.00994)."
+      },
+      "extra_diagnostics": null,
+      "oc_points": [
+        {
+          "bin": "PS1 2010-14",
+          "facility": "PS1",
+          "n_obs": 29,
+          "year_eff": 2012.976,
+          "bjd_eff": 2456284.59594,
+          "oc_s": -76.11,
+          "oc_err_s": 2.13,
+          "pred_gr_s": -77.53,
+          "resid_s": 1.42
+        },
+        {
+          "bin": "DR4 2014-17",
+          "facility": "Gaia",
+          "n_obs": 51,
+          "year_eff": 2015.972,
+          "bjd_eff": 2457378.7725,
+          "oc_s": -33.1,
+          "oc_err_s": 1.42,
+          "pred_gr_s": -31.68,
+          "resid_s": -1.42
+        },
+        {
+          "bin": "DR4 2017-20",
+          "facility": "Gaia",
+          "n_obs": 51,
+          "year_eff": 2018.874,
+          "bjd_eff": 2458438.87679,
+          "oc_s": -4.73,
+          "oc_err_s": 1.42,
+          "pred_gr_s": -4.73,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2018-19",
+          "facility": "ZTF",
+          "n_obs": 308,
+          "year_eff": 2019.039,
+          "bjd_eff": 2458498.96151,
+          "oc_s": -2.3,
+          "oc_err_s": 1.42,
+          "pred_gr_s": -3.72,
+          "resid_s": 1.42
+        },
+        {
+          "bin": "ZTF 2020-21",
+          "facility": "ZTF",
+          "n_obs": 171,
+          "year_eff": 2021.027,
+          "bjd_eff": 2459225.11831,
+          "oc_s": 4.14,
+          "oc_err_s": 1.42,
+          "pred_gr_s": 4.14,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2022-23",
+          "facility": "ZTF",
+          "n_obs": 91,
+          "year_eff": 2023.443,
+          "bjd_eff": 2460107.47753,
+          "oc_s": 1.41,
+          "oc_err_s": 2.13,
+          "pred_gr_s": 2.83,
+          "resid_s": -1.42
+        },
+        {
+          "bin": "ZTF 2024-26",
+          "facility": "ZTF",
+          "n_obs": 108,
+          "year_eff": 2024.892,
+          "bjd_eff": 2460636.72803,
+          "oc_s": -3.67,
+          "oc_err_s": 2.13,
+          "pred_gr_s": -3.67,
+          "resid_s": 0.0
+        }
+      ],
+      "rival_separation_forecasts": [],
+      "future_predictions": {
+        "yr_2028": {
+          "year": 2028.0,
+          "cycle_E_from_tref": 212243,
+          "oc_vs_ztf_linear_s": -32.07,
+          "oc_local_1sigma_full_cov_s": 5.53,
+          "example_primary_eclipse_bjd_tdb": 2461771.99654794
+        },
+        "yr_2030": {
+          "year": 2030.0,
+          "cycle_E_from_tref": 256611,
+          "oc_vs_ztf_linear_s": -60.78,
+          "oc_local_1sigma_full_cov_s": 8.32,
+          "example_primary_eclipse_bjd_tdb": 2462502.50116931
+        }
+      }
+    },
+    "ZTF_J2029_1534": {
+      "name": "ZTF J2029+1534",
+      "role": "NOVEL_PRIMARY",
+      "mode": "eclipse",
+      "n_facilities": 3,
+      "facility_counts": {
+        "ztf": 1039,
+        "dr4": 44,
+        "ps1": 20
+      },
+      "dr4_afg_reconstruction": {
+        "n_transits": 44,
+        "n_af_ccds": 377,
+        "af_to_g_max_rel_err": 6.036563e-08
+      },
+      "geom_ztf_blind": [
+        0.0755,
+        0.0,
+        0.0604,
+        0.0564
+      ],
+      "ztf_only": {
+        "N": 1039,
+        "span_yr": 7.3807,
+        "tref_bjd": 2457988.9125375384,
+        "P_s_fit": 1252.056812257,
+        "f0_d": 69.00645334474343,
+        "ph0": 0.12098447086954674,
+        "f0_zero_d": 69.00646587651357,
+        "ph0_zero": 0.12848876039486223,
+        "pd_e12": -1.6817,
+        "sig_lo_e12": 0.8294,
+        "sig_hi_e12": 0.8724,
+        "sig_sym_e12": 0.8509,
+        "dchi2_vs_0": 3.473,
+        "sqrt_delta": 1.864,
+        "chi2_min": 1366.454,
+        "chi2_zero": 1371.102,
+        "dof": 1021,
+        "rchi2": 1.3383,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.19658,
+        "mc_gw_eq_lo": 0.06983,
+        "mc_gw_eq_hi": 0.05346
+      },
+      "ztf_dr4": {
+        "N": 1083,
+        "span_yr": 10.9211,
+        "tref_bjd": 2457988.9125375384,
+        "P_s_fit": 1252.056942838,
+        "f0_d": 69.00644614786857,
+        "ph0": 0.11583409609869698,
+        "f0_zero_d": 69.00646140757499,
+        "ph0_zero": 0.12056223804828489,
+        "pd_e12": -2.5304,
+        "sig_lo_e12": 0.5825,
+        "sig_hi_e12": 0.4228,
+        "sig_sym_e12": 0.5026,
+        "dchi2_vs_0": 24.374,
+        "sqrt_delta": 4.937,
+        "chi2_min": 1388.901,
+        "chi2_zero": 1420.867,
+        "dof": 1059,
+        "rchi2": 1.3115,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.2512,
+        "mc_gw_eq_lo": 0.0261,
+        "mc_gw_eq_hi": 0.03325
+      },
+      "full": {
+        "N": 1103,
+        "span_yr": 16.2073,
+        "tref_bjd": 2457988.9125375384,
+        "P_s_fit": 1252.056993613,
+        "f0_d": 69.00644334940573,
+        "ph0": 0.11431761971333536,
+        "f0_zero_d": 69.0064614721638,
+        "ph0_zero": 0.12068221349619503,
+        "pd_e12": -2.8981,
+        "sig_lo_e12": 0.1533,
+        "sig_hi_e12": 0.1502,
+        "sig_sym_e12": 0.1518,
+        "dchi2_vs_0": 29.168,
+        "sqrt_delta": 5.401,
+        "chi2_min": 1416.495,
+        "chi2_zero": 1455.001,
+        "dof": 1073,
+        "rchi2": 1.3201,
+        "alias_dchi2": 1.933,
+        "rival_modes": [
+          {
+            "pd_e12": -3.8502,
+            "f0_d": 69.0064358567242,
+            "ph0": 0.10990714465273403,
+            "dchi2": 1.933,
+            "cov_3x3_f0_ph0_pd": [
+              [
+                2.139068591796828e-12,
+                9.299037589443766e-10,
+                2.633400150279005e-19
+              ],
+              [
+                9.299037589443762e-10,
+                3.116769485947147e-06,
+                -7.964804132655067e-17
+              ],
+              [
+                2.633400150279006e-19,
+                -7.964804132655066e-17,
+                5.842431527522647e-26
+              ]
+            ]
+          }
+        ],
+        "cycle_alias_pm10_min_dchi2": 457.03,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            3.8777251026342834e-13,
+            2.364189060134833e-10,
+            1.1055240859544965e-20
+          ],
+          [
+            2.364189060134834e-10,
+            2.793798860689325e-06,
+            -1.810091441844824e-16
+          ],
+          [
+            1.1055240859544963e-20,
+            -1.810091441844824e-16,
+            2.2730635631529865e-26
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 0.62271,
+          "sigma_ph0_s_h10": 2.09277,
+          "sigma_pd_1e12_h10": 0.15077,
+          "sigma_pd_1e12_h20": 0.14979,
+          "max_step_halving_rel_diff": 0.00646
+        },
+        "mc_gw_eq": 0.27251,
+        "mc_gw_eq_lo": 0.00856,
+        "mc_gw_eq_hi": 0.00856
+      },
+      "external_t0_check": {
+        "instrument": "Palomar 200-in / CHIMERA",
+        "t0_mjd_bjd": 58757.255378,
+        "t0_err_s": 4.752,
+        "primary_diff_s": -0.405,
+        "secondary_diff_s": 625.623,
+        "nearest_eclipse_diff_s": -0.405,
+        "p_half_swap_used": false,
+        "citation": "Burdge et al. 2020 (ApJ 905, 32, Table 3; arXiv:2009.02567)",
+        "notes": "CHIMERA high-speed eclipse mid-time."
+      },
+      "physics": {
+        "galactic_l_deg": 58.584,
+        "galactic_b_deg": -13.466,
+        "dr4_plx_raw_mas": 1.725,
+        "dr4_plx_err_mas": 0.5764,
+        "dr4_plx_bias_mas": -0.036,
+        "dr4_plx_corr_mas": 1.761,
+        "dr4_plx_snr": 3.06,
+        "d_dr4_invplx_kpc": 0.568,
+        "d_adopted_kpc": 2.02,
+        "d_adopted_err_kpc": 0.15,
+        "dr4_ruwe": 0.9673,
+        "dr4_aen_mas": 0.0,
+        "dr4_ipd_multi_peak": 0,
+        "dr4_pm_mas_yr": 14.812,
+        "pd_shklovskii_e16": 13.48,
+        "pd_galactic_e16": -3.127,
+        "pd_kinematic_total_e16": 10.353,
+        "pd_kinematic_invplx_e16": 2.924,
+        "kinematic_frac_of_obs": 0.00035724,
+        "kinematic_frac_of_gr": 0.00036345,
+        "mc_model": 0.2697,
+        "mc_model_err": 0.02466,
+        "pd_gr_model_e12": -2.8486,
+        "pd_gr_model_err_e12": 0.434,
+        "kappa_tidal_resid": 0.0174,
+        "kappa_tidal_err": 0.1639,
+        "lisa_4yr": {
+          "convention": "Two-channel sky- and polarization-averaged unilateral PSD S_n (Robson+2019 Eqs. 9-18, low-f 3/10): h_c = A*sqrt(4*f*T*F_i), rho = h_c/sqrt(f*S_n).",
+          "uncertainty_note": "Illustrative quadrature combining adopted distance error, (5/3)*sigma(M_c,eq), and a unilateral 1-degree inclination sensitivity (not a full joint posterior).",
+          "f_gw_mHz": 1.5974,
+          "A_gw_eq_1e23": 4.605,
+          "h_c_4yr_2ch": 2.0891e-20,
+          "h_noise_lisa": 3.5154e-21,
+          "snr_4yr_2ch_mc_eq": 5.94,
+          "snr_4yr_2ch_mc_eq_sens_err": 0.54,
+          "snr_4yr_2ch_mc_model": 5.84,
+          "snr_4yr_2ch_d_dr4": 21.14,
+          "mc_eq_Msun": 0.27251
+        }
+      },
+      "sensitivity": {
+        "exposure_model_ablation": {
+          "template_used": "eclipse",
+          "afg_9ccd_primary_e12": -2.8981,
+          "afg_clean_af1_9_flags_e12": -2.911,
+          "legacy_4p4s_local_e12": -2.915,
+          "ccd_individual_gccd_e12": -2.96
+        },
+        "free_eclipse_geometry_slsqp": {
+          "pd_e12": -2.928,
+          "chi2": 1413.9,
+          "geom": [
+            0.0707,
+            0.0,
+            0.0537,
+            0.0497
+          ]
+        },
+        "free_eclipse_geometry_rival_slsqp": {
+          "pd_e12": -3.928,
+          "chi2": 1417.03,
+          "geom": [
+            0.0689,
+            0.0,
+            0.0551,
+            0.0511
+          ]
+        },
+        "extra_sin2phi_pd_e12": -2.925,
+        "fourier_k4_check": {
+          "pd_e12": -2.7803,
+          "sig_sym_e12": 1.215,
+          "sqrt_delta": 2.326,
+          "rchi2": 1.6297
+        },
+        "chromatic_and_cut_checks": {
+          "ztf_zg_plus_dr4_ps1_e12": -2.916,
+          "ztf_zr_plus_dr4_ps1_e12": -2.948,
+          "ps1_per_filter_separate_e12": -3.082,
+          "ztf_plus_ps1_no_dr4_e12": -2.912,
+          "ztf_flux_cap_1p35_e12": -2.886,
+          "ztf_no_flux_cap_e12": -2.93
+        },
+        "jackknife": {
+          "ps1_loo_pd_e12": [
+            -2.897,
+            -2.905,
+            -2.897,
+            -2.899,
+            -2.898,
+            -2.898,
+            -2.894,
+            -2.995,
+            -2.897,
+            -2.896,
+            -2.898,
+            -2.898,
+            -2.904,
+            -2.801,
+            -2.895,
+            -2.911,
+            -2.898,
+            -2.902,
+            -2.898,
+            -2.325
+          ],
+          "dr4_loo_top5_pd_e12": [
+            -2.906,
+            -2.904,
+            -2.904,
+            -2.898,
+            -2.899
+          ],
+          "ztf_leave_season_out_pd_e12": {
+            "drop_2018_19": -2.581,
+            "drop_2020_21": -2.993,
+            "drop_2022_23": -2.882,
+            "drop_2024_26": -3.099
+          },
+          "ps1_loo_all_rows_tested": true,
+          "ps1_most_influential_row": {
+            "row_idx": 19,
+            "bjd_tdb": 2456487.052596,
+            "norm_flux": 1.10443,
+            "pd_without_row_e12": -2.325,
+            "abs_shift_e12": 0.5731
+          }
+        }
+      },
+      "monte_carlo": {
+        "method": "Local multi-start analytic-Jacobian trust-region least_squares with 30-day block sign-flip residuals and per-replica profile-inverted coverage (Delta_j(p_true) <= 1)",
+        "block_days": 30.0,
+        "n_null": 300,
+        "n_inj": 100,
+        "data_matched_pd_e12": -2.89814,
+        "data_matched_dchi2": 29.168,
+        "data_vs_primary_pd_diff_e12": 4e-05,
+        "data_vs_primary_dchi2_diff": 0.0,
+        "null_exceed_obs_count": 0,
+        "null_p_rank": 0.003322,
+        "null_ul95": 0.009936,
+        "null_p95_dchi2": 2.793,
+        "null_max_dchi2": 6.567,
+        "null_max_sqrt_delta": 2.563,
+        "null_ge_9_count": 0,
+        "null_pd_q025_e12": -0.7938,
+        "null_pd_q975_e12": 0.6251,
+        "inj_pd_true_e12": -2.8981,
+        "inj_pd_q16_e12": -3.0937,
+        "inj_pd_median_e12": -2.929,
+        "inj_pd_q84_e12": -2.8184,
+        "inj_emp_sig_lo_from_med_e12": 0.1647,
+        "inj_emp_sig_hi_from_med_e12": 0.1107,
+        "inj_bias_e12": -0.0309,
+        "inj_profile_inverted_coverage": 0.84,
+        "inj_profile_inverted_covered_count": 84,
+        "inj_median_sqrt_delta": 6.48,
+        "inj_frac_ge_9": 1.0,
+        "scope_note": "Local multi-start calibration for fixed ZTF template and mode neighborhoods; sqrt(Delta_0) is not a global Gaussian significance, and empirical tail calibration is bounded by N=300 nulls (p_rank >= 1/301, UL95 >= 0.00994).",
+        "dual_mode_j2029_audit": {
+          "boundary_e12": -3.45,
+          "primary_injected_switch_to_rival_count": 6,
+          "rival_injected_pd_true_e12": -3.8502,
+          "rival_injected_q16_q50_q84_e12": [
+            -3.9902,
+            -3.7133,
+            -3.2763
+          ],
+          "rival_injected_profile_coverage": 0.62,
+          "rival_injected_switch_to_primary_count": 24
+        }
+      },
+      "extra_diagnostics": null,
+      "oc_points": [
+        {
+          "bin": "PS1 2010-14",
+          "facility": "PS1",
+          "n_obs": 20,
+          "year_eff": 2011.463,
+          "bjd_eff": 2455731.78557,
+          "oc_s": -125.42,
+          "oc_err_s": 1.25,
+          "pred_gr_s": -125.42,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "DR4 2014-17",
+          "facility": "Gaia",
+          "n_obs": 33,
+          "year_eff": 2016.408,
+          "bjd_eff": 2457538.14032,
+          "oc_s": -39.73,
+          "oc_err_s": 12.52,
+          "pred_gr_s": -32.21,
+          "resid_s": -7.51
+        },
+        {
+          "bin": "DR4 2017-20",
+          "facility": "Gaia",
+          "n_obs": 11,
+          "year_eff": 2018.241,
+          "bjd_eff": 2458207.35565,
+          "oc_s": -11.99,
+          "oc_err_s": 20.66,
+          "pred_gr_s": -11.99,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2018-19",
+          "facility": "ZTF",
+          "n_obs": 404,
+          "year_eff": 2019.269,
+          "bjd_eff": 2458582.86305,
+          "oc_s": -1.53,
+          "oc_err_s": 1.88,
+          "pred_gr_s": -4.04,
+          "resid_s": 2.5
+        },
+        {
+          "bin": "ZTF 2020-21",
+          "facility": "ZTF",
+          "n_obs": 244,
+          "year_eff": 2021.203,
+          "bjd_eff": 2459289.49257,
+          "oc_s": -1.93,
+          "oc_err_s": 2.5,
+          "pred_gr_s": 4.33,
+          "resid_s": -6.26
+        },
+        {
+          "bin": "ZTF 2022-23",
+          "facility": "ZTF",
+          "n_obs": 218,
+          "year_eff": 2023.049,
+          "bjd_eff": 2459963.75276,
+          "oc_s": 3.01,
+          "oc_err_s": 1.88,
+          "pred_gr_s": 4.26,
+          "resid_s": -1.25
+        },
+        {
+          "bin": "ZTF 2024-26",
+          "facility": "ZTF",
+          "n_obs": 173,
+          "year_eff": 2025.142,
+          "bjd_eff": 2460727.95223,
+          "oc_s": -1.55,
+          "oc_err_s": 3.13,
+          "pred_gr_s": -5.3,
+          "resid_s": 3.76
+        }
+      ],
+      "rival_separation_forecasts": [
+        {
+          "pd_e12": -3.8502,
+          "dchi2": 1.933,
+          "separation_forecasts": {
+            "yr_2028_0": {
+              "cycle_E_from_tref": 261057,
+              "primary_bjd_tdb": 2461771.99427444,
+              "rival_bjd_tdb": 2461771.99415114,
+              "delta_t_rival_minus_primary_s": -10.65,
+              "primary_local_1sigma_s": 5.28,
+              "rival_local_1sigma_s": 5.77
+            },
+            "yr_2030_0": {
+              "cycle_E_from_tref": 311467,
+              "primary_bjd_tdb": 2462502.50516201,
+              "rival_bjd_tdb": 2462502.50491893,
+              "delta_t_rival_minus_primary_s": -21.0,
+              "primary_local_1sigma_s": 7.88,
+              "rival_local_1sigma_s": 9.09
+            },
+            "palomar_2028_08_04": {
+              "cycle_E_from_tref": 275950,
+              "primary_bjd_tdb": 2461987.81453249,
+              "rival_bjd_tdb": 2461987.81437746,
+              "delta_t_rival_minus_primary_s": -13.4,
+              "primary_local_1sigma_s": 5.99,
+              "rival_local_1sigma_s": 6.66
+            },
+            "palomar_2030_08_04": {
+              "cycle_E_from_tref": 326325,
+              "primary_bjd_tdb": 2462717.81819,
+              "rival_bjd_tdb": 2462717.81790492,
+              "delta_t_rival_minus_primary_s": -24.63,
+              "primary_local_1sigma_s": 8.75,
+              "rival_local_1sigma_s": 10.23
+            }
+          }
+        }
+      ],
+      "future_predictions": {
+        "yr_2028": {
+          "year": 2028.0,
+          "cycle_E_from_tref": 261057,
+          "oc_vs_ztf_linear_s": -34.69,
+          "oc_local_1sigma_full_cov_s": 5.28,
+          "example_primary_eclipse_bjd_tdb": 2461771.99427444
+        },
+        "yr_2030": {
+          "year": 2030.0,
+          "cycle_E_from_tref": 311467,
+          "oc_vs_ztf_linear_s": -66.44,
+          "oc_local_1sigma_full_cov_s": 7.88,
+          "example_primary_eclipse_bjd_tdb": 2462502.50516201
+        }
+      }
+    },
+    "ZTF_J1749_0924": {
+      "name": "ZTF J1749+0924",
+      "role": "NOVEL_CANDIDATE",
+      "mode": "eclipse",
+      "n_facilities": 3,
+      "facility_counts": {
+        "ztf": 2025,
+        "dr4": 52,
+        "ps1": 43
+      },
+      "dr4_afg_reconstruction": {
+        "n_transits": 52,
+        "n_af_ccds": 456,
+        "af_to_g_max_rel_err": 7.140588e-08
+      },
+      "geom_ztf_blind": [
+        0.0548,
+        0.0,
+        0.0388,
+        0.0348
+      ],
+      "ztf_only": {
+        "N": 2025,
+        "span_yr": 7.5856,
+        "tref_bjd": 2458160.8674953403,
+        "P_s_fit": 1586.033535195,
+        "f0_d": 54.47551901188756,
+        "ph0": 0.7706477211811932,
+        "f0_zero_d": 54.47553073997839,
+        "ph0_zero": 0.776140679704413,
+        "pd_e12": -2.8032,
+        "sig_lo_e12": 1.1498,
+        "sig_hi_e12": 1.1606,
+        "sig_sym_e12": 1.1552,
+        "dchi2_vs_0": 6.105,
+        "sqrt_delta": 2.471,
+        "chi2_min": 2196.054,
+        "chi2_zero": 2202.735,
+        "dof": 2007,
+        "rchi2": 1.0942,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.33837,
+        "mc_gw_eq_lo": 0.09283,
+        "mc_gw_eq_hi": 0.0775
+      },
+      "ztf_dr4": {
+        "N": 2077,
+        "span_yr": 10.9967,
+        "tref_bjd": 2458160.8674953403,
+        "P_s_fit": 1586.033499485,
+        "f0_d": 54.47552023839852,
+        "ph0": 0.771336097567428,
+        "f0_zero_d": 54.47553006601879,
+        "ph0_zero": 0.7753646132894706,
+        "pd_e12": -2.5338,
+        "sig_lo_e12": 1.1415,
+        "sig_hi_e12": 0.5502,
+        "sig_sym_e12": 0.8458,
+        "dchi2_vs_0": 16.821,
+        "sqrt_delta": 4.101,
+        "chi2_min": 2242.377,
+        "chi2_zero": 2260.749,
+        "dof": 2053,
+        "rchi2": 1.0922,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.31846,
+        "mc_gw_eq_lo": 0.0435,
+        "mc_gw_eq_hi": 0.07962
+      },
+      "full": {
+        "N": 2120,
+        "span_yr": 15.3801,
+        "tref_bjd": 2458160.8674953403,
+        "P_s_fit": 1586.03348227,
+        "f0_d": 54.47552082971264,
+        "ph0": 0.7715646343827366,
+        "f0_zero_d": 54.47553007318795,
+        "ph0_zero": 0.7753812215939162,
+        "pd_e12": -2.3822,
+        "sig_lo_e12": 0.3236,
+        "sig_hi_e12": 0.3288,
+        "sig_sym_e12": 0.3262,
+        "dchi2_vs_0": 20.555,
+        "sqrt_delta": 4.534,
+        "chi2_min": 2285.813,
+        "chi2_zero": 2308.293,
+        "dof": 2090,
+        "rchi2": 1.0937,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": 303.52,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            7.085561404919792e-13,
+            2.342587890978376e-10,
+            1.2066612677656378e-19
+          ],
+          [
+            2.342587890978377e-10,
+            1.4519264961979611e-06,
+            -1.7846763425308778e-16
+          ],
+          [
+            1.2066612677656376e-19,
+            -1.7846763425308786e-16,
+            9.30938432767871e-26
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 0.84176,
+          "sigma_ph0_s_h10": 1.91111,
+          "sigma_pd_1e12_h10": 0.30511,
+          "sigma_pd_1e12_h20": 0.30422,
+          "max_step_halving_rel_diff": 0.00303
+        },
+        "mc_gw_eq": 0.30689,
+        "mc_gw_eq_lo": 0.02617,
+        "mc_gw_eq_hi": 0.02438
+      },
+      "external_t0_check": {
+        "instrument": "Palomar 200-in / CHIMERA",
+        "t0_mjd_bjd": 58634.41086,
+        "t0_err_s": 1.728,
+        "primary_diff_s": -18.374,
+        "secondary_diff_s": 774.643,
+        "nearest_eclipse_diff_s": -18.374,
+        "p_half_swap_used": false,
+        "citation": "Burdge et al. 2020 (ApJ 905, 32, Tables 3 & 7; arXiv:2009.02567)",
+        "notes": "Table 3 T0 epoch is 2019-05-31 (MJD 58634.41086), whereas Table 7 lists the CHIMERA night as 2020-07-15 (dark-sky Palomar cycles 22378-22390 at 04:42-09:59 UTC; cycle 22367 falls in Palomar daytime). Propagated uncertainty sqrt((N*sigma_P)^2 + sigma_T0^2) = 9.99 s; treated strictly as a propagation diagnostic, not as a confirmed external epoch anchor, pending the original CHIMERA light curve or mid-time.",
+        "dark_sky_2020_07_15_cycles": [
+          22378,
+          22390
+        ],
+        "dark_sky_2020_07_15_diff_range_s": [
+          -6.12,
+          -6.113
+        ],
+        "dark_sky_2020_07_15_prop_sigma_s": 9.997,
+        "dark_sky_2020_07_15_diagnostic_z": -0.612
+      },
+      "physics": {
+        "galactic_l_deg": 34.509,
+        "galactic_b_deg": 17.903,
+        "dr4_plx_raw_mas": -0.7638,
+        "dr4_plx_err_mas": 0.5576,
+        "dr4_plx_bias_mas": -0.0392,
+        "dr4_plx_corr_mas": -0.7246,
+        "dr4_plx_snr": -1.3,
+        "d_dr4_invplx_kpc": null,
+        "d_adopted_kpc": 1.55,
+        "d_adopted_err_kpc": 0.19,
+        "dr4_ruwe": 1.0424,
+        "dr4_aen_mas": 1.01986,
+        "dr4_ipd_multi_peak": 0,
+        "dr4_pm_mas_yr": 13.198,
+        "pd_shklovskii_e16": 10.402,
+        "pd_galactic_e16": -2.084,
+        "pd_kinematic_total_e16": 8.318,
+        "pd_kinematic_invplx_e16": null,
+        "kinematic_frac_of_obs": 0.00034919,
+        "kinematic_frac_of_gr": 0.00038281,
+        "mc_model": 0.29042,
+        "mc_model_err": 0.03202,
+        "pd_gr_model_e12": -2.173,
+        "pd_gr_model_err_e12": 0.3993,
+        "kappa_tidal_resid": 0.0963,
+        "kappa_tidal_err": 0.2512,
+        "lisa_4yr": {
+          "convention": "Two-channel sky- and polarization-averaged unilateral PSD S_n (Robson+2019 Eqs. 9-18, low-f 3/10): h_c = A*sqrt(4*f*T*F_i), rho = h_c/sqrt(f*S_n).",
+          "uncertainty_note": "Illustrative quadrature combining adopted distance error, (5/3)*sigma(M_c,eq), and a unilateral 1-degree inclination sensitivity (not a full joint posterior).",
+          "f_gw_mHz": 1.261,
+          "A_gw_eq_1e23": 6.249,
+          "h_c_4yr_2ch": 2.5398e-20,
+          "h_noise_lisa": 6.0992e-21,
+          "snr_4yr_2ch_mc_eq": 4.16,
+          "snr_4yr_2ch_mc_eq_sens_err": 0.77,
+          "snr_4yr_2ch_mc_model": 3.8,
+          "snr_4yr_2ch_d_dr4": null,
+          "mc_eq_Msun": 0.30689
+        }
+      },
+      "sensitivity": {
+        "exposure_model_ablation": {
+          "template_used": "eclipse",
+          "afg_9ccd_primary_e12": -2.3822,
+          "afg_clean_af1_9_flags_e12": -2.384,
+          "legacy_4p4s_local_e12": -2.377,
+          "ccd_individual_gccd_e12": -2.356
+        },
+        "free_eclipse_geometry_slsqp": {
+          "pd_e12": -1.989,
+          "chi2": 2276.49,
+          "geom": [
+            0.0441,
+            0.0,
+            0.0256,
+            0.0216
+          ]
+        },
+        "free_eclipse_geometry_rival_slsqp": null,
+        "extra_sin2phi_pd_e12": -2.392,
+        "fourier_k4_check": {
+          "pd_e12": -15.9044,
+          "sig_sym_e12": 3.6664,
+          "sqrt_delta": 2.849,
+          "rchi2": 1.2111
+        },
+        "chromatic_and_cut_checks": {
+          "ztf_zg_plus_dr4_ps1_e12": -2.468,
+          "ztf_zr_plus_dr4_ps1_e12": -2.546,
+          "ps1_per_filter_separate_e12": -2.443,
+          "ztf_plus_ps1_no_dr4_e12": -2.374,
+          "ztf_flux_cap_1p35_e12": -2.203,
+          "ztf_no_flux_cap_e12": -2.488
+        },
+        "jackknife": {
+          "ps1_loo_pd_e12": [
+            -2.397,
+            -2.385,
+            -2.381,
+            -2.397,
+            -2.382
+          ],
+          "dr4_loo_top5_pd_e12": [
+            -2.378,
+            -2.382,
+            -2.382,
+            -2.382,
+            -2.378
+          ],
+          "ztf_leave_season_out_pd_e12": {
+            "drop_2018_19": -2.501,
+            "drop_2020_21": -2.314,
+            "drop_2022_23": -2.331,
+            "drop_2024_26": -2.383
+          },
+          "ps1_loo_all_rows_tested": false,
+          "ps1_most_influential_row": {
+            "row_idx": 27,
+            "bjd_tdb": 2456472.994997,
+            "norm_flux": 0.84877,
+            "pd_without_row_e12": -2.397,
+            "abs_shift_e12": 0.0148
+          }
+        }
+      },
+      "monte_carlo": {
+        "method": "Local multi-start analytic-Jacobian trust-region least_squares with 30-day block sign-flip residuals and per-replica profile-inverted coverage (Delta_j(p_true) <= 1)",
+        "block_days": 30.0,
+        "n_null": 300,
+        "n_inj": 100,
+        "data_matched_pd_e12": -2.38222,
+        "data_matched_dchi2": 20.555,
+        "data_vs_primary_pd_diff_e12": 2e-05,
+        "data_vs_primary_dchi2_diff": 0.0,
+        "null_exceed_obs_count": 0,
+        "null_p_rank": 0.003322,
+        "null_ul95": 0.009936,
+        "null_p95_dchi2": 6.668,
+        "null_max_dchi2": 11.288,
+        "null_max_sqrt_delta": 3.36,
+        "null_ge_9_count": 2,
+        "null_pd_q025_e12": -1.7313,
+        "null_pd_q975_e12": 1.4417,
+        "inj_pd_true_e12": -2.3822,
+        "inj_pd_q16_e12": -2.8503,
+        "inj_pd_median_e12": -2.3135,
+        "inj_pd_q84_e12": -1.846,
+        "inj_emp_sig_lo_from_med_e12": 0.5368,
+        "inj_emp_sig_hi_from_med_e12": 0.4674,
+        "inj_bias_e12": 0.0687,
+        "inj_profile_inverted_coverage": 0.66,
+        "inj_profile_inverted_covered_count": 66,
+        "inj_median_sqrt_delta": 4.81,
+        "inj_frac_ge_9": 0.96,
+        "scope_note": "Local multi-start calibration for fixed ZTF template and mode neighborhoods; sqrt(Delta_0) is not a global Gaussian significance, and empirical tail calibration is bounded by N=300 nulls (p_rank >= 1/301, UL95 >= 0.00994)."
+      },
+      "extra_diagnostics": null,
+      "oc_points": [
+        {
+          "bin": "PS1 2010-14",
+          "facility": "PS1",
+          "n_obs": 43,
+          "year_eff": 2012.046,
+          "bjd_eff": 2455944.71072,
+          "oc_s": -69.62,
+          "oc_err_s": 9.52,
+          "pred_gr_s": -69.62,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "DR4 2014-17",
+          "facility": "Gaia",
+          "n_obs": 33,
+          "year_eff": 2015.474,
+          "bjd_eff": 2457196.87629,
+          "oc_s": -27.62,
+          "oc_err_s": 3.17,
+          "pred_gr_s": -27.62,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "DR4 2017-20",
+          "facility": "Gaia",
+          "n_obs": 19,
+          "year_eff": 2018.63,
+          "bjd_eff": 2458349.6246,
+          "oc_s": -4.49,
+          "oc_err_s": 34.1,
+          "pred_gr_s": -4.49,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2018-19",
+          "facility": "ZTF",
+          "n_obs": 799,
+          "year_eff": 2019.25,
+          "bjd_eff": 2458576.14083,
+          "oc_s": -3.28,
+          "oc_err_s": 1.59,
+          "pred_gr_s": -1.7,
+          "resid_s": -1.59
+        },
+        {
+          "bin": "ZTF 2020-21",
+          "facility": "ZTF",
+          "n_obs": 544,
+          "year_eff": 2021.096,
+          "bjd_eff": 2459250.39712,
+          "oc_s": 4.8,
+          "oc_err_s": 1.59,
+          "pred_gr_s": 3.21,
+          "resid_s": 1.59
+        },
+        {
+          "bin": "ZTF 2022-23",
+          "facility": "ZTF",
+          "n_obs": 342,
+          "year_eff": 2023.286,
+          "bjd_eff": 2460050.32361,
+          "oc_s": 2.43,
+          "oc_err_s": 2.38,
+          "pred_gr_s": 2.43,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2024-26",
+          "facility": "ZTF",
+          "n_obs": 340,
+          "year_eff": 2025.393,
+          "bjd_eff": 2460819.93726,
+          "oc_s": -5.1,
+          "oc_err_s": 3.97,
+          "pred_gr_s": -5.1,
+          "resid_s": 0.0
+        }
+      ],
+      "rival_separation_forecasts": [],
+      "future_predictions": {
+        "yr_2028": {
+          "year": 2028.0,
+          "cycle_E_from_tref": 196718,
+          "oc_vs_ztf_linear_s": -23.6,
+          "oc_local_1sigma_full_cov_s": 7.11,
+          "example_primary_eclipse_bjd_tdb": 2461772.00737019
+        },
+        "yr_2030": {
+          "year": 2030.0,
+          "cycle_E_from_tref": 236512,
+          "oc_vs_ztf_linear_s": -44.69,
+          "oc_local_1sigma_full_cov_s": 10.79,
+          "example_primary_eclipse_bjd_tdb": 2462502.50023853
+        }
+      }
+    },
+    "ZTF_J1901_5309": {
+      "name": "ZTF J1901+5309",
+      "role": "NOVEL_PRIMARY",
+      "mode": "eclipse",
+      "n_facilities": 3,
+      "facility_counts": {
+        "ztf": 4534,
+        "dr4": 84,
+        "ps1": 39
+      },
+      "dr4_afg_reconstruction": {
+        "n_transits": 84,
+        "n_af_ccds": 721,
+        "af_to_g_max_rel_err": 7.96764e-08
+      },
+      "geom_ztf_blind": [
+        0.0559,
+        0.0,
+        0.0489,
+        0.0243
+      ],
+      "ztf_only": {
+        "N": 4534,
+        "span_yr": 7.5887,
+        "tref_bjd": 2458167.3547514044,
+        "P_s_fit": 2436.1080233,
+        "f0_d": 35.46640755403394,
+        "ph0": 0.40325683863681283,
+        "f0_zero_d": 35.46640875416233,
+        "ph0_zero": 0.4037046537162761,
+        "pd_e12": -0.7148,
+        "sig_lo_e12": 0.3613,
+        "sig_hi_e12": 0.3614,
+        "sig_sym_e12": 0.3614,
+        "dchi2_vs_0": 3.912,
+        "sqrt_delta": 1.978,
+        "chi2_min": 7423.815,
+        "chi2_zero": 7430.246,
+        "dof": 4516,
+        "rchi2": 1.6439,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.22893,
+        "mc_gw_eq_lo": 0.0789,
+        "mc_gw_eq_hi": 0.06369
+      },
+      "ztf_dr4": {
+        "N": 4618,
+        "span_yr": 10.9619,
+        "tref_bjd": 2458167.3547514044,
+        "P_s_fit": 2436.108052886,
+        "f0_d": 35.46640712329258,
+        "ph0": 0.403064873394751,
+        "f0_zero_d": 35.46640872541228,
+        "ph0_zero": 0.4036655409775656,
+        "pd_e12": -0.9526,
+        "sig_lo_e12": 0.3497,
+        "sig_hi_e12": 0.357,
+        "sig_sym_e12": 0.3533,
+        "dchi2_vs_0": 6.966,
+        "sqrt_delta": 2.639,
+        "chi2_min": 7456.131,
+        "chi2_zero": 7467.437,
+        "dof": 4594,
+        "rchi2": 1.623,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.27198,
+        "mc_gw_eq_lo": 0.06678,
+        "mc_gw_eq_hi": 0.05613
+      },
+      "full": {
+        "N": 4657,
+        "span_yr": 15.3449,
+        "tref_bjd": 2458167.3547514044,
+        "P_s_fit": 2436.108083011,
+        "f0_d": 35.466406684719885,
+        "ph0": 0.4028849845936401,
+        "f0_zero_d": 35.46640808692435,
+        "ph0_zero": 0.4028606673737917,
+        "pd_e12": -1.2026,
+        "sig_lo_e12": 0.15,
+        "sig_hi_e12": 0.1444,
+        "sig_sym_e12": 0.1472,
+        "dchi2_vs_0": 85.461,
+        "sqrt_delta": 9.245,
+        "chi2_min": 7498.572,
+        "chi2_zero": 7637.071,
+        "dof": 4627,
+        "rchi2": 1.6206,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": 13427.36,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            5.5207891563452926e-14,
+            2.4027972730065733e-11,
+            2.718817954095062e-20
+          ],
+          [
+            2.4027972730065727e-11,
+            3.844713554813025e-08,
+            2.6791685153937885e-18
+          ],
+          [
+            2.718817954095063e-20,
+            2.679168515393799e-18,
+            2.1144712860614988e-26
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 0.23496,
+          "sigma_ph0_s_h10": 0.47767,
+          "sigma_pd_1e12_h10": 0.14541,
+          "sigma_pd_1e12_h20": 0.14666,
+          "max_step_halving_rel_diff": 0.00925
+        },
+        "mc_gw_eq": 0.31279,
+        "mc_gw_eq_lo": 0.0231,
+        "mc_gw_eq_hi": 0.02285
+      },
+      "external_t0_check": {
+        "instrument": "Palomar 200-in / CHIMERA",
+        "t0_mjd_bjd": 58703.3738042,
+        "t0_err_s": 0.26784,
+        "primary_diff_s": 0.617,
+        "secondary_diff_s": -1217.437,
+        "nearest_eclipse_diff_s": 0.617,
+        "p_half_swap_used": false,
+        "citation": "Burdge et al. 2020 (ApJ 905, 32, Table 3) / Coughlin et al. 2020",
+        "notes": "CHIMERA high-speed eclipse mid-time."
+      },
+      "physics": {
+        "galactic_l_deg": 83.334,
+        "galactic_b_deg": 19.979,
+        "dr4_plx_raw_mas": 1.0752,
+        "dr4_plx_err_mas": 0.0609,
+        "dr4_plx_bias_mas": -0.0549,
+        "dr4_plx_corr_mas": 1.1301,
+        "dr4_plx_snr": 18.55,
+        "d_dr4_invplx_kpc": 0.885,
+        "d_adopted_kpc": 0.831,
+        "d_adopted_err_kpc": 0.049,
+        "dr4_ruwe": 0.9424,
+        "dr4_aen_mas": 0.0,
+        "dr4_ipd_multi_peak": 0,
+        "dr4_pm_mas_yr": 5.69,
+        "pd_shklovskii_e16": 1.592,
+        "pd_galactic_e16": -4.708,
+        "pd_kinematic_total_e16": -3.116,
+        "pd_kinematic_invplx_e16": -3.281,
+        "kinematic_frac_of_obs": 0.00025913,
+        "kinematic_frac_of_gr": 0.00025829,
+        "mc_model": 0.3134,
+        "mc_model_err": 0.02787,
+        "pd_gr_model_e12": -1.2065,
+        "pd_gr_model_err_e12": 0.1788,
+        "kappa_tidal_resid": -0.0032,
+        "kappa_tidal_err": 0.1916,
+        "lisa_4yr": {
+          "convention": "Two-channel sky- and polarization-averaged unilateral PSD S_n (Robson+2019 Eqs. 9-18, low-f 3/10): h_c = A*sqrt(4*f*T*F_i), rho = h_c/sqrt(f*S_n).",
+          "uncertainty_note": "Illustrative quadrature combining adopted distance error, (5/3)*sigma(M_c,eq), and a unilateral 1-degree inclination sensitivity (not a full joint posterior).",
+          "f_gw_mHz": 0.821,
+          "A_gw_eq_1e23": 9.038,
+          "h_c_4yr_2ch": 2.929e-20,
+          "h_noise_lisa": 1.1889e-20,
+          "snr_4yr_2ch_mc_eq": 2.46,
+          "snr_4yr_2ch_mc_eq_sens_err": 0.34,
+          "snr_4yr_2ch_mc_model": 2.47,
+          "snr_4yr_2ch_d_dr4": 2.31,
+          "mc_eq_Msun": 0.31279
+        }
+      },
+      "sensitivity": {
+        "exposure_model_ablation": {
+          "template_used": "eclipse",
+          "afg_9ccd_primary_e12": -1.2026,
+          "afg_clean_af1_9_flags_e12": -1.176,
+          "legacy_4p4s_local_e12": -1.208,
+          "ccd_individual_gccd_e12": -1.278
+        },
+        "free_eclipse_geometry_slsqp": {
+          "pd_e12": -1.213,
+          "chi2": 6441.97,
+          "geom": [
+            0.0416,
+            0.0,
+            0.0382,
+            0.0104
+          ]
+        },
+        "free_eclipse_geometry_rival_slsqp": null,
+        "extra_sin2phi_pd_e12": -1.196,
+        "fourier_k4_check": {
+          "pd_e12": -6.6945,
+          "sig_sym_e12": 3.034,
+          "sqrt_delta": 2.127,
+          "rchi2": 4.9493
+        },
+        "chromatic_and_cut_checks": {
+          "ztf_zg_plus_dr4_ps1_e12": -1.125,
+          "ztf_zr_plus_dr4_ps1_e12": -1.392,
+          "ps1_per_filter_separate_e12": -0.921,
+          "ztf_plus_ps1_no_dr4_e12": -1.176,
+          "ztf_flux_cap_1p35_e12": -1.203,
+          "ztf_no_flux_cap_e12": -1.203
+        },
+        "jackknife": {
+          "ps1_loo_pd_e12": [
+            -1.156,
+            -1.217,
+            -1.268,
+            -1.069,
+            -1.209
+          ],
+          "dr4_loo_top5_pd_e12": [
+            -1.182,
+            -1.199,
+            -1.204,
+            -1.2,
+            -1.203
+          ],
+          "ztf_leave_season_out_pd_e12": {
+            "drop_2018_19": -1.242,
+            "drop_2020_21": -1.225,
+            "drop_2022_23": -1.182,
+            "drop_2024_26": -1.282
+          },
+          "ps1_loo_all_rows_tested": false,
+          "ps1_most_influential_row": {
+            "row_idx": 2,
+            "bjd_tdb": 2455737.038415,
+            "norm_flux": 0.85942,
+            "pd_without_row_e12": -1.069,
+            "abs_shift_e12": 0.1336
+          }
+        }
+      },
+      "monte_carlo": {
+        "method": "Local multi-start analytic-Jacobian trust-region least_squares with 30-day block sign-flip residuals and per-replica profile-inverted coverage (Delta_j(p_true) <= 1)",
+        "block_days": 30.0,
+        "n_null": 300,
+        "n_inj": 100,
+        "data_matched_pd_e12": -1.20261,
+        "data_matched_dchi2": 85.461,
+        "data_vs_primary_pd_diff_e12": 1e-05,
+        "data_vs_primary_dchi2_diff": 0.0,
+        "null_exceed_obs_count": 0,
+        "null_p_rank": 0.003322,
+        "null_ul95": 0.009936,
+        "null_p95_dchi2": 4.238,
+        "null_max_dchi2": 7.525,
+        "null_max_sqrt_delta": 2.743,
+        "null_ge_9_count": 0,
+        "null_pd_q025_e12": -0.2721,
+        "null_pd_q975_e12": 0.2554,
+        "inj_pd_true_e12": -1.2026,
+        "inj_pd_q16_e12": -1.4074,
+        "inj_pd_median_e12": -1.2395,
+        "inj_pd_q84_e12": -1.0856,
+        "inj_emp_sig_lo_from_med_e12": 0.168,
+        "inj_emp_sig_hi_from_med_e12": 0.1538,
+        "inj_bias_e12": -0.0369,
+        "inj_profile_inverted_coverage": 0.62,
+        "inj_profile_inverted_covered_count": 62,
+        "inj_median_sqrt_delta": 9.28,
+        "inj_frac_ge_9": 1.0,
+        "scope_note": "Local multi-start calibration for fixed ZTF template and mode neighborhoods; sqrt(Delta_0) is not a global Gaussian significance, and empirical tail calibration is bounded by N=300 nulls (p_rank >= 1/301, UL95 >= 0.00994)."
+      },
+      "extra_diagnostics": null,
+      "oc_points": [
+        {
+          "bin": "PS1 2010-14",
+          "facility": "PS1",
+          "n_obs": 39,
+          "year_eff": 2011.587,
+          "bjd_eff": 2455777.32829,
+          "oc_s": -24.57,
+          "oc_err_s": 1.22,
+          "pred_gr_s": -24.57,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "DR4 2014-17",
+          "facility": "Gaia",
+          "n_obs": 42,
+          "year_eff": 2016.064,
+          "bjd_eff": 2457412.21973,
+          "oc_s": -11.73,
+          "oc_err_s": 3.65,
+          "pred_gr_s": -6.85,
+          "resid_s": -4.87
+        },
+        {
+          "bin": "DR4 2017-20",
+          "facility": "Gaia",
+          "n_obs": 42,
+          "year_eff": 2019.054,
+          "bjd_eff": 2458504.64819,
+          "oc_s": -0.51,
+          "oc_err_s": 6.09,
+          "pred_gr_s": -0.51,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2018-19",
+          "facility": "ZTF",
+          "n_obs": 2199,
+          "year_eff": 2019.029,
+          "bjd_eff": 2458495.33961,
+          "oc_s": -0.54,
+          "oc_err_s": 1.22,
+          "pred_gr_s": -0.54,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2020-21",
+          "facility": "ZTF",
+          "n_obs": 1033,
+          "year_eff": 2020.896,
+          "bjd_eff": 2459177.31084,
+          "oc_s": 1.22,
+          "oc_err_s": 1.22,
+          "pred_gr_s": 1.22,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2022-23",
+          "facility": "ZTF",
+          "n_obs": 695,
+          "year_eff": 2022.957,
+          "bjd_eff": 2459929.86921,
+          "oc_s": 1.16,
+          "oc_err_s": 1.22,
+          "pred_gr_s": 1.16,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2024-26",
+          "facility": "ZTF",
+          "n_obs": 607,
+          "year_eff": 2025.067,
+          "bjd_eff": 2460700.90301,
+          "oc_s": -1.05,
+          "oc_err_s": 1.22,
+          "pred_gr_s": -1.05,
+          "resid_s": 0.0
+        }
+      ],
+      "rival_separation_forecasts": [],
+      "future_predictions": {
+        "yr_2028": {
+          "year": 2028.0,
+          "cycle_E_from_tref": 127843,
+          "oc_vs_ztf_linear_s": -7.77,
+          "oc_local_1sigma_full_cov_s": 1.61,
+          "example_primary_eclipse_bjd_tdb": 2461771.98812162
+        },
+        "yr_2030": {
+          "year": 2030.0,
+          "cycle_E_from_tref": 153752,
+          "oc_vs_ztf_linear_s": -14.77,
+          "oc_local_1sigma_full_cov_s": 2.55,
+          "example_primary_eclipse_bjd_tdb": 2462502.51027018
+        }
+      }
+    },
+    "ZTF_J0538_1953": {
+      "name": "ZTF J0538+1953",
+      "role": "BENCHMARK_REFINEMENT",
+      "mode": "eclipse",
+      "n_facilities": 3,
+      "facility_counts": {
+        "ztf": 673,
+        "dr4": 66,
+        "ps1": 18
+      },
+      "dr4_afg_reconstruction": {
+        "n_transits": 66,
+        "n_af_ccds": 576,
+        "af_to_g_max_rel_err": 9.235522e-08
+      },
+      "geom_ztf_blind": [
+        0.0575,
+        0.0488,
+        0.0892,
+        0.0852
+      ],
+      "ztf_only": {
+        "N": 673,
+        "span_yr": 7.535,
+        "tref_bjd": 2458065.9283138188,
+        "P_s_fit": 866.603926775,
+        "f0_d": 99.6995251585387,
+        "ph0": 0.7914087381835089,
+        "f0_zero_d": 99.69964899352478,
+        "ph0_zero": 0.843040958651026,
+        "pd_e12": -8.9153,
+        "sig_lo_e12": 0.5322,
+        "sig_hi_e12": 0.5553,
+        "sig_sym_e12": 0.5437,
+        "dchi2_vs_0": 172.714,
+        "sqrt_delta": 13.142,
+        "chi2_min": 1249.334,
+        "chi2_zero": 1578.766,
+        "dof": 655,
+        "rchi2": 1.9074,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.37016,
+        "mc_gw_eq_lo": 0.01401,
+        "mc_gw_eq_hi": 0.0131
+      },
+      "ztf_dr4": {
+        "N": 739,
+        "span_yr": 11.0737,
+        "tref_bjd": 2458065.9283138188,
+        "P_s_fit": 866.603912811,
+        "f0_d": 99.69952676503405,
+        "ph0": 0.7918142653743492,
+        "f0_zero_d": 99.69964884718685,
+        "ph0_zero": 0.8427890870010316,
+        "pd_e12": -8.7913,
+        "sig_lo_e12": 0.2847,
+        "sig_hi_e12": 0.3053,
+        "sig_sym_e12": 0.295,
+        "dchi2_vs_0": 251.022,
+        "sqrt_delta": 15.844,
+        "chi2_min": 1311.144,
+        "chi2_zero": 1771.46,
+        "dof": 715,
+        "rchi2": 1.8338,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.36706,
+        "mc_gw_eq_lo": 0.0077,
+        "mc_gw_eq_hi": 0.00709
+      },
+      "full": {
+        "N": 757,
+        "span_yr": 15.8297,
+        "tref_bjd": 2458065.9283138188,
+        "P_s_fit": 866.603891606,
+        "f0_d": 99.69952920462178,
+        "ph0": 0.7925947144567312,
+        "f0_zero_d": 99.69965122557672,
+        "ph0_zero": 0.8463266507244955,
+        "pd_e12": -8.6071,
+        "sig_lo_e12": 0.2488,
+        "sig_hi_e12": 0.164,
+        "sig_sym_e12": 0.2064,
+        "dchi2_vs_0": 330.697,
+        "sqrt_delta": 18.185,
+        "chi2_min": 1324.562,
+        "chi2_zero": 1927.078,
+        "dof": 727,
+        "rchi2": 1.822,
+        "alias_dchi2": 81.037,
+        "rival_modes": [
+          {
+            "pd_e12": -6.7175,
+            "f0_d": 99.69955385948795,
+            "ph0": 0.8001691495089689,
+            "dchi2": 81.037,
+            "cov_3x3_f0_ph0_pd": [
+              [
+                1.930696856361175e-14,
+                -4.237984578149407e-11,
+                -2.575887841677581e-22
+              ],
+              [
+                -4.2379845781493955e-11,
+                2.315397330423086e-07,
+                -2.7963774734235694e-18
+              ],
+              [
+                -2.5758878416776036e-22,
+                -2.796377473423562e-18,
+                9.219173603988241e-29
+              ]
+            ]
+          },
+          {
+            "pd_e12": -12.0728,
+            "f0_d": 99.69948204385014,
+            "ph0": 0.7752508704214777,
+            "dchi2": 138.385,
+            "cov_3x3_f0_ph0_pd": [
+              [
+                1.946797801366255e-12,
+                8.232820463159325e-10,
+                1.217327384477266e-19
+              ],
+              [
+                8.232820463159316e-10,
+                1.767160896003459e-06,
+                -2.3670051473353418e-18
+              ],
+              [
+                1.2173273844772662e-19,
+                -2.3670051473352998e-18,
+                1.2299210467568669e-26
+              ]
+            ]
+          },
+          {
+            "pd_e12": 0.2012,
+            "f0_d": 99.69958580663716,
+            "ph0": 0.8100125671444407,
+            "dchi2": 546.906,
+            "cov_3x3_f0_ph0_pd": [
+              [
+                9.391430368151018e-13,
+                3.9572756610202615e-10,
+                1.4285200211368837e-20
+              ],
+              [
+                3.9572756610202615e-10,
+                2.1337232016977466e-06,
+                -7.167115600375558e-17
+              ],
+              [
+                1.4285200211368852e-20,
+                -7.167115600375552e-17,
+                9.085346054424383e-27
+              ]
+            ]
+          }
+        ],
+        "cycle_alias_pm10_min_dchi2": 755.41,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            4.328537837231719e-12,
+            1.1876001262189658e-09,
+            3.1823919495023485e-19
+          ],
+          [
+            1.1876001262189651e-09,
+            1.5068343013439434e-06,
+            4.1996959672052233e-17
+          ],
+          [
+            3.182391949502348e-19,
+            4.199695967205222e-17,
+            2.782500816485277e-26
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 2.08051,
+          "sigma_ph0_s_h10": 1.06378,
+          "sigma_pd_1e12_h10": 0.16681,
+          "sigma_pd_1e12_h20": 0.16672,
+          "max_step_halving_rel_diff": 0.00069
+        },
+        "mc_gw_eq": 0.36242,
+        "mc_gw_eq_lo": 0.00416,
+        "mc_gw_eq_hi": 0.00625
+      },
+      "external_t0_check": {
+        "instrument": "GTC / HiPERCAM",
+        "t0_mjd_bjd": 58734.23560684,
+        "t0_err_s": 0.042336,
+        "primary_diff_s": -1.055,
+        "secondary_diff_s": 432.247,
+        "nearest_eclipse_diff_s": -1.055,
+        "p_half_swap_used": false,
+        "citation": "Burdge et al. 2020 (ApJ 905, 32, Table 3; arXiv:2009.02567)",
+        "notes": "GTC HiPERCAM high-speed primary eclipse mid-time (program GTC01-18AGHIP)."
+      },
+      "physics": {
+        "galactic_l_deg": 186.81,
+        "galactic_b_deg": -6.221,
+        "dr4_plx_raw_mas": 1.2419,
+        "dr4_plx_err_mas": 0.1688,
+        "dr4_plx_bias_mas": -0.0521,
+        "dr4_plx_corr_mas": 1.2941,
+        "dr4_plx_snr": 7.66,
+        "d_dr4_invplx_kpc": 0.773,
+        "d_adopted_kpc": 0.684,
+        "d_adopted_err_kpc": 0.055,
+        "dr4_ruwe": 0.9975,
+        "dr4_aen_mas": 0.0,
+        "dr4_ipd_multi_peak": 0,
+        "dr4_pm_mas_yr": 6.256,
+        "pd_shklovskii_e16": 0.563,
+        "pd_galactic_e16": 0.374,
+        "pd_kinematic_total_e16": 0.938,
+        "pd_kinematic_invplx_e16": 1.054,
+        "kinematic_frac_of_obs": 1.0893e-05,
+        "kinematic_frac_of_gr": 1.2773e-05,
+        "mc_model": 0.3294,
+        "mc_model_err": 0.02382,
+        "pd_gr_model_e12": -7.34,
+        "pd_gr_model_err_e12": 0.8847,
+        "kappa_tidal_resid": 0.1726,
+        "kappa_tidal_err": 0.1441,
+        "lisa_4yr": {
+          "convention": "Two-channel sky- and polarization-averaged unilateral PSD S_n (Robson+2019 Eqs. 9-18, low-f 3/10): h_c = A*sqrt(4*f*T*F_i), rho = h_c/sqrt(f*S_n).",
+          "uncertainty_note": "Illustrative quadrature combining adopted distance error, (5/3)*sigma(M_c,eq), and a unilateral 1-degree inclination sensitivity (not a full joint posterior).",
+          "f_gw_mHz": 2.3079,
+          "A_gw_eq_1e23": 27.955,
+          "h_c_4yr_2ch": 1.5373e-19,
+          "h_noise_lisa": 1.3871e-21,
+          "snr_4yr_2ch_mc_eq": 110.83,
+          "snr_4yr_2ch_mc_eq_sens_err": 9.35,
+          "snr_4yr_2ch_mc_model": 94.52,
+          "snr_4yr_2ch_d_dr4": 98.1,
+          "mc_eq_Msun": 0.36242
+        }
+      },
+      "sensitivity": {
+        "exposure_model_ablation": {
+          "template_used": "eclipse",
+          "afg_9ccd_primary_e12": -8.6071,
+          "afg_clean_af1_9_flags_e12": -8.626,
+          "legacy_4p4s_local_e12": -8.53,
+          "ccd_individual_gccd_e12": -8.473
+        },
+        "free_eclipse_geometry_slsqp": {
+          "pd_e12": -8.551,
+          "chi2": 1265.23,
+          "geom": [
+            0.0582,
+            0.0199,
+            0.0664,
+            0.0267
+          ]
+        },
+        "free_eclipse_geometry_rival_slsqp": null,
+        "extra_sin2phi_pd_e12": -8.584,
+        "fourier_k4_check": {
+          "pd_e12": -10.9586,
+          "sig_sym_e12": 0.1373,
+          "sqrt_delta": 9.102,
+          "rchi2": 2.7465
+        },
+        "chromatic_and_cut_checks": {
+          "ztf_zg_plus_dr4_ps1_e12": -8.483,
+          "ztf_zr_plus_dr4_ps1_e12": -8.474,
+          "ps1_per_filter_separate_e12": -8.572,
+          "ztf_plus_ps1_no_dr4_e12": -8.584,
+          "ztf_flux_cap_1p35_e12": -8.607,
+          "ztf_no_flux_cap_e12": -8.609
+        },
+        "jackknife": {
+          "ps1_loo_pd_e12": [
+            -8.607,
+            -8.758,
+            -8.551,
+            -8.631,
+            -8.586
+          ],
+          "dr4_loo_top5_pd_e12": [
+            -8.616,
+            -8.607,
+            -8.607,
+            -8.632,
+            -8.599
+          ],
+          "ztf_leave_season_out_pd_e12": {
+            "drop_2018_19": -8.525,
+            "drop_2020_21": -8.572,
+            "drop_2022_23": -8.606,
+            "drop_2024_26": -8.346
+          },
+          "ps1_loo_all_rows_tested": false,
+          "ps1_most_influential_row": {
+            "row_idx": 10,
+            "bjd_tdb": 2455208.963825,
+            "norm_flux": 0.92916,
+            "pd_without_row_e12": -8.758,
+            "abs_shift_e12": 0.1509
+          }
+        }
+      },
+      "monte_carlo": {
+        "method": "Local multi-start analytic-Jacobian trust-region least_squares with 30-day block sign-flip residuals and per-replica profile-inverted coverage (Delta_j(p_true) <= 1)",
+        "block_days": 30.0,
+        "n_null": 300,
+        "n_inj": 100,
+        "data_matched_pd_e12": -8.60713,
+        "data_matched_dchi2": 330.697,
+        "data_vs_primary_pd_diff_e12": 3e-05,
+        "data_vs_primary_dchi2_diff": 0.0,
+        "null_exceed_obs_count": 0,
+        "null_p_rank": 0.003322,
+        "null_ul95": 0.009936,
+        "null_p95_dchi2": 3.269,
+        "null_max_dchi2": 9.038,
+        "null_max_sqrt_delta": 3.006,
+        "null_ge_9_count": 1,
+        "null_pd_q025_e12": -0.1519,
+        "null_pd_q975_e12": 0.6964,
+        "inj_pd_true_e12": -8.6071,
+        "inj_pd_q16_e12": -8.6755,
+        "inj_pd_median_e12": -8.6111,
+        "inj_pd_q84_e12": -8.4645,
+        "inj_emp_sig_lo_from_med_e12": 0.0644,
+        "inj_emp_sig_hi_from_med_e12": 0.1466,
+        "inj_bias_e12": -0.004,
+        "inj_profile_inverted_coverage": 0.86,
+        "inj_profile_inverted_covered_count": 86,
+        "inj_median_sqrt_delta": 18.41,
+        "inj_frac_ge_9": 1.0,
+        "scope_note": "Local multi-start calibration for fixed ZTF template and mode neighborhoods; sqrt(Delta_0) is not a global Gaussian significance, and empirical tail calibration is bounded by N=300 nulls (p_rank >= 1/301, UL95 >= 0.00994)."
+      },
+      "extra_diagnostics": null,
+      "oc_points": [
+        {
+          "bin": "PS1 2010-14",
+          "facility": "PS1",
+          "n_obs": 18,
+          "year_eff": 2013.957,
+          "bjd_eff": 2456642.76887,
+          "oc_s": -73.01,
+          "oc_err_s": 2.6,
+          "pred_gr_s": -73.01,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "DR4 2014-17",
+          "facility": "Gaia",
+          "n_obs": 42,
+          "year_eff": 2016.816,
+          "bjd_eff": 2457687.17,
+          "oc_s": -1.8,
+          "oc_err_s": 3.03,
+          "pred_gr_s": -0.94,
+          "resid_s": -0.87
+        },
+        {
+          "bin": "DR4 2017-20",
+          "facility": "Gaia",
+          "n_obs": 24,
+          "year_eff": 2017.644,
+          "bjd_eff": 2457989.51029,
+          "oc_s": -9.03,
+          "oc_err_s": 5.63,
+          "pred_gr_s": 4.83,
+          "resid_s": -13.87
+        },
+        {
+          "bin": "ZTF 2018-19",
+          "facility": "ZTF",
+          "n_obs": 312,
+          "year_eff": 2019.007,
+          "bjd_eff": 2458487.24081,
+          "oc_s": -0.43,
+          "oc_err_s": 0.43,
+          "pred_gr_s": -0.43,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2020-21",
+          "facility": "ZTF",
+          "n_obs": 40,
+          "year_eff": 2020.53,
+          "bjd_eff": 2459043.6312,
+          "oc_s": -24.59,
+          "oc_err_s": 3.03,
+          "pred_gr_s": -28.06,
+          "resid_s": 3.47
+        },
+        {
+          "bin": "ZTF 2022-23",
+          "facility": "ZTF",
+          "n_obs": 7,
+          "year_eff": 2022.349,
+          "bjd_eff": 2459707.8706,
+          "oc_s": 29.36,
+          "oc_err_s": 63.7,
+          "pred_gr_s": -91.1,
+          "resid_s": 120.46
+        },
+        {
+          "bin": "ZTF 2024-26",
+          "facility": "ZTF",
+          "n_obs": 311,
+          "year_eff": 2024.18,
+          "bjd_eff": 2460376.89499,
+          "oc_s": -187.66,
+          "oc_err_s": 0.87,
+          "pred_gr_s": -187.66,
+          "resid_s": 0.0
+        }
+      ],
+      "rival_separation_forecasts": [
+        {
+          "pd_e12": -6.7175,
+          "dchi2": 81.037,
+          "separation_forecasts": {
+            "yr_2028_0": {
+              "cycle_E_from_tref": 369493,
+              "primary_bjd_tdb": 2461771.99601543,
+              "rival_bjd_tdb": 2461771.9964687,
+              "delta_t_rival_minus_primary_s": 39.16,
+              "primary_local_1sigma_s": 4.46,
+              "rival_local_1sigma_s": 0.86
+            },
+            "yr_2030_0": {
+              "cycle_E_from_tref": 442324,
+              "primary_bjd_tdb": 2462502.49841732,
+              "rival_bjd_tdb": 2462502.49925024,
+              "delta_t_rival_minus_primary_s": 71.96,
+              "primary_local_1sigma_s": 7.48,
+              "rival_local_1sigma_s": 1.08
+            }
+          }
+        }
+      ],
+      "future_predictions": {
+        "yr_2028": {
+          "year": 2028.0,
+          "cycle_E_from_tref": 369493,
+          "oc_vs_ztf_linear_s": -495.77,
+          "oc_local_1sigma_full_cov_s": 4.46,
+          "example_primary_eclipse_bjd_tdb": 2461771.99601543
+        },
+        "yr_2030": {
+          "year": 2030.0,
+          "cycle_E_from_tref": 442324,
+          "oc_vs_ztf_linear_s": -714.66,
+          "oc_local_1sigma_full_cov_s": 7.48,
+          "example_primary_eclipse_bjd_tdb": 2462502.49841732
+        }
+      }
+    },
+    "ZTF_J1539_5027": {
+      "name": "ZTF J1539+5027",
+      "role": "BENCHMARK_GR",
+      "mode": "eclipse",
+      "n_facilities": 3,
+      "facility_counts": {
+        "ztf": 1570,
+        "dr4": 58,
+        "ps1": 35
+      },
+      "dr4_afg_reconstruction": {
+        "n_transits": 58,
+        "n_af_ccds": 497,
+        "af_to_g_max_rel_err": 9.174108e-08
+      },
+      "geom_ztf_blind": [
+        0.1243,
+        0.0683,
+        0.0721,
+        0.0681
+      ],
+      "ztf_only": {
+        "N": 1570,
+        "span_yr": 7.5448,
+        "tref_bjd": 2458315.8206187445,
+        "P_s_fit": 414.791512924,
+        "f0_d": 208.29741522675508,
+        "ph0": 0.3140124775268577,
+        "f0_zero_d": 208.2980122180035,
+        "ph0_zero": 0.4701607987082468,
+        "pd_e12": -23.5989,
+        "sig_lo_e12": 0.1071,
+        "sig_hi_e12": 0.104,
+        "sig_sym_e12": 0.1055,
+        "dchi2_vs_0": 2206.366,
+        "sqrt_delta": 46.972,
+        "chi2_min": 1476.307,
+        "chi2_zero": 3682.672,
+        "dof": 1552,
+        "rchi2": 0.9512,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.31772,
+        "mc_gw_eq_lo": 0.00084,
+        "mc_gw_eq_hi": 0.00086
+      },
+      "ztf_dr4": {
+        "N": 1628,
+        "span_yr": 11.0393,
+        "tref_bjd": 2458315.8206187445,
+        "P_s_fit": 414.791519282,
+        "f0_d": 208.2974120337427,
+        "ph0": 0.3133148796108005,
+        "f0_zero_d": 208.29797598618484,
+        "ph0_zero": 0.39093422019151614,
+        "pd_e12": -23.6707,
+        "sig_lo_e12": 0.0818,
+        "sig_hi_e12": 0.0829,
+        "sig_sym_e12": 0.0824,
+        "dchi2_vs_0": 2742.338,
+        "sqrt_delta": 52.367,
+        "chi2_min": 1523.184,
+        "chi2_zero": 4265.522,
+        "dof": 1604,
+        "rchi2": 0.9496,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.3183,
+        "mc_gw_eq_lo": 0.00067,
+        "mc_gw_eq_hi": 0.00066
+      },
+      "full": {
+        "N": 1663,
+        "span_yr": 14.4438,
+        "tref_bjd": 2458315.8206187445,
+        "P_s_fit": 414.791519065,
+        "f0_d": 208.29741214263942,
+        "ph0": 0.3133635553476473,
+        "f0_zero_d": 208.29792247050506,
+        "ph0_zero": 0.42808057257098686,
+        "pd_e12": -23.6689,
+        "sig_lo_e12": 0.0276,
+        "sig_hi_e12": 0.0278,
+        "sig_sym_e12": 0.0277,
+        "dchi2_vs_0": 2799.414,
+        "sqrt_delta": 52.909,
+        "chi2_min": 1564.779,
+        "chi2_zero": 4364.193,
+        "dof": 1633,
+        "rchi2": 0.9582,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": 1414.89,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            1.2465351982800588e-12,
+            6.488411151072236e-10,
+            -5.096988793139721e-21
+          ],
+          [
+            6.488411151072237e-10,
+            2.8227685806098665e-06,
+            -2.5695425808127996e-17
+          ],
+          [
+            -5.0969887931397206e-21,
+            -2.5695425808128e-17,
+            7.716206053737403e-28
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 1.11648,
+          "sigma_ph0_s_h10": 0.6969,
+          "sigma_pd_1e12_h10": 0.02778,
+          "sigma_pd_1e12_h20": 0.02764,
+          "max_step_halving_rel_diff": 0.00484
+        },
+        "mc_gw_eq": 0.31829,
+        "mc_gw_eq_lo": 0.00022,
+        "mc_gw_eq_hi": 0.00022
+      },
+      "external_t0_check": null,
+      "physics": {
+        "galactic_l_deg": 80.775,
+        "galactic_b_deg": 50.582,
+        "dr4_plx_raw_mas": 0.4343,
+        "dr4_plx_err_mas": 0.3427,
+        "dr4_plx_bias_mas": -0.054,
+        "dr4_plx_corr_mas": 0.4883,
+        "dr4_plx_snr": 1.42,
+        "d_dr4_invplx_kpc": 2.048,
+        "d_adopted_kpc": 2.34,
+        "d_adopted_err_kpc": 0.14,
+        "dr4_ruwe": 1.0395,
+        "dr4_aen_mas": 0.86864,
+        "dr4_ipd_multi_peak": 0,
+        "dr4_pm_mas_yr": 4.036,
+        "pd_shklovskii_e16": 0.384,
+        "pd_galactic_e16": -3.379,
+        "pd_kinematic_total_e16": -2.995,
+        "pd_kinematic_invplx_e16": -2.877,
+        "kinematic_frac_of_obs": 1.2652e-05,
+        "kinematic_frac_of_gr": 1.3717e-05,
+        "mc_model": 0.30323,
+        "mc_model_err": 0.0127,
+        "pd_gr_model_e12": -21.8319,
+        "pd_gr_model_err_e12": 1.5245,
+        "kappa_tidal_resid": 0.0841,
+        "kappa_tidal_err": 0.0757,
+        "lisa_4yr": {
+          "convention": "Two-channel sky- and polarization-averaged unilateral PSD S_n (Robson+2019 Eqs. 9-18, low-f 3/10): h_c = A*sqrt(4*f*T*F_i), rho = h_c/sqrt(f*S_n).",
+          "uncertainty_note": "Illustrative quadrature combining adopted distance error, (5/3)*sigma(M_c,eq), and a unilateral 1-degree inclination sensitivity (not a full joint posterior).",
+          "f_gw_mHz": 4.8217,
+          "A_gw_eq_1e23": 10.756,
+          "h_c_4yr_2ch": 8.6491e-20,
+          "h_noise_lisa": 8.6287e-22,
+          "snr_4yr_2ch_mc_eq": 100.24,
+          "snr_4yr_2ch_mc_eq_sens_err": 6.1,
+          "snr_4yr_2ch_mc_model": 92.46,
+          "snr_4yr_2ch_d_dr4": 114.53,
+          "mc_eq_Msun": 0.31829
+        }
+      },
+      "sensitivity": {
+        "exposure_model_ablation": {
+          "template_used": "eclipse",
+          "afg_9ccd_primary_e12": -23.6689,
+          "afg_clean_af1_9_flags_e12": -23.666,
+          "legacy_4p4s_local_e12": -23.663,
+          "ccd_individual_gccd_e12": -23.706
+        }
+      },
+      "monte_carlo": null,
+      "extra_diagnostics": null,
+      "oc_points": [
+        {
+          "bin": "PS1 2010-14",
+          "facility": "PS1",
+          "n_obs": 35,
+          "year_eff": 2011.886,
+          "bjd_eff": 2455886.32401,
+          "oc_s": -1848.92,
+          "oc_err_s": 1.24,
+          "pred_gr_s": -1848.92,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "DR4 2014-17",
+          "facility": "Gaia",
+          "n_obs": 32,
+          "year_eff": 2016.187,
+          "bjd_eff": 2457457.43832,
+          "oc_s": -370.63,
+          "oc_err_s": 2.07,
+          "pred_gr_s": -369.8,
+          "resid_s": -0.83
+        },
+        {
+          "bin": "DR4 2017-20",
+          "facility": "Gaia",
+          "n_obs": 26,
+          "year_eff": 2018.769,
+          "bjd_eff": 2458400.24735,
+          "oc_s": 14.66,
+          "oc_err_s": 2.07,
+          "pred_gr_s": 13.0,
+          "resid_s": 1.66
+        },
+        {
+          "bin": "ZTF 2018-19",
+          "facility": "ZTF",
+          "n_obs": 783,
+          "year_eff": 2018.916,
+          "bjd_eff": 2458453.93336,
+          "oc_s": 23.4,
+          "oc_err_s": 0.41,
+          "pred_gr_s": 23.4,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2020-21",
+          "facility": "ZTF",
+          "n_obs": 463,
+          "year_eff": 2020.829,
+          "bjd_eff": 2459152.74859,
+          "oc_s": 46.41,
+          "oc_err_s": 0.62,
+          "pred_gr_s": 46.82,
+          "resid_s": -0.41
+        },
+        {
+          "bin": "ZTF 2022-23",
+          "facility": "ZTF",
+          "n_obs": 212,
+          "year_eff": 2022.916,
+          "bjd_eff": 2459915.10457,
+          "oc_s": -164.05,
+          "oc_err_s": 1.04,
+          "pred_gr_s": -164.88,
+          "resid_s": 0.83
+        },
+        {
+          "bin": "ZTF 2024-26",
+          "facility": "ZTF",
+          "n_obs": 112,
+          "year_eff": 2024.58,
+          "bjd_eff": 2460522.89338,
+          "oc_s": -511.84,
+          "oc_err_s": 1.66,
+          "pred_gr_s": -511.02,
+          "resid_s": -0.83
+        }
+      ],
+      "rival_separation_forecasts": [],
+      "future_predictions": {
+        "yr_2028": {
+          "year": 2028.0,
+          "cycle_E_from_tref": 719919,
+          "oc_vs_ztf_linear_s": -1716.39,
+          "oc_local_1sigma_full_cov_s": 3.24,
+          "example_primary_eclipse_bjd_tdb": 2461771.99980244
+        },
+        "yr_2030": {
+          "year": 2030.0,
+          "cycle_E_from_tref": 872083,
+          "oc_vs_ztf_linear_s": -2729.32,
+          "oc_local_1sigma_full_cov_s": 4.68,
+          "example_primary_eclipse_bjd_tdb": 2462502.49919595
+        }
+      }
+    },
+    "SDSS_J0651_2844": {
+      "name": "SDSS J0651+2844",
+      "role": "BENCHMARK_GR",
+      "mode": "eclipse",
+      "n_facilities": 3,
+      "facility_counts": {
+        "ztf": 1262,
+        "dr4": 60,
+        "ps1": 50
+      },
+      "dr4_afg_reconstruction": {
+        "n_transits": 60,
+        "n_af_ccds": 520,
+        "af_to_g_max_rel_err": 7.691846e-08
+      },
+      "geom_ztf_blind": [
+        0.1437,
+        0.0239,
+        0.1007,
+        0.0967
+      ],
+      "ztf_only": {
+        "N": 1262,
+        "span_yr": 7.5682,
+        "tref_bjd": 2458071.5411609146,
+        "P_s_fit": 765.204515625,
+        "f0_d": 112.91099076880755,
+        "ph0": 0.1358440421274769,
+        "f0_zero_d": 112.91115146094252,
+        "ph0_zero": 0.2294688446718318,
+        "pd_e12": -8.0564,
+        "sig_lo_e12": 1.1582,
+        "sig_hi_e12": 1.1124,
+        "sig_sym_e12": 1.1353,
+        "dchi2_vs_0": 60.971,
+        "sqrt_delta": 7.808,
+        "chi2_min": 2117.947,
+        "chi2_zero": 2221.751,
+        "dof": 1244,
+        "rchi2": 1.7025,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.30757,
+        "mc_gw_eq_lo": 0.02623,
+        "mc_gw_eq_hi": 0.02581
+      },
+      "ztf_dr4": {
+        "N": 1322,
+        "span_yr": 11.1028,
+        "tref_bjd": 2458071.5411609146,
+        "P_s_fit": 765.204651374,
+        "f0_d": 112.9109707382105,
+        "ph0": 0.12203623218959471,
+        "f0_zero_d": 112.91109638089554,
+        "ph0_zero": 0.16032000556251497,
+        "pd_e12": -8.9774,
+        "sig_lo_e12": 0.3134,
+        "sig_hi_e12": 0.4279,
+        "sig_sym_e12": 0.3706,
+        "dchi2_vs_0": 221.352,
+        "sqrt_delta": 14.878,
+        "chi2_min": 2158.555,
+        "chi2_zero": 2526.661,
+        "dof": 1298,
+        "rchi2": 1.663,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.32821,
+        "mc_gw_eq_lo": 0.00948,
+        "mc_gw_eq_hi": 0.00683
+      },
+      "full": {
+        "N": 1372,
+        "span_yr": 15.8654,
+        "tref_bjd": 2458071.5411609146,
+        "P_s_fit": 765.204653899,
+        "f0_d": 112.91097036559057,
+        "ph0": 0.12262370243440687,
+        "f0_zero_d": 112.91109656484025,
+        "ph0_zero": 0.1605124711860564,
+        "pd_e12": -9.0402,
+        "sig_lo_e12": 0.1493,
+        "sig_hi_e12": 0.1428,
+        "sig_sym_e12": 0.1461,
+        "dchi2_vs_0": 271.66,
+        "sqrt_delta": 16.482,
+        "chi2_min": 2242.891,
+        "chi2_zero": 2696.918,
+        "dof": 1342,
+        "rchi2": 1.6713,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": 401.54,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            2.5294126073144885e-12,
+            4.94692700505757e-10,
+            4.867782240413472e-20
+          ],
+          [
+            4.946927005057576e-10,
+            7.159711258944761e-06,
+            -2.3154377147199056e-16
+          ],
+          [
+            4.8677822404134686e-20,
+            -2.315437714719907e-16,
+            2.1052117236901386e-26
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 1.59041,
+          "sigma_ph0_s_h10": 2.04751,
+          "sigma_pd_1e12_h10": 0.14509,
+          "sigma_pd_1e12_h20": 0.14488,
+          "max_step_halving_rel_diff": 0.00147
+        },
+        "mc_gw_eq": 0.32958,
+        "mc_gw_eq_lo": 0.00313,
+        "mc_gw_eq_hi": 0.00325
+      },
+      "external_t0_check": null,
+      "physics": {
+        "galactic_l_deg": 186.928,
+        "galactic_b_deg": 12.689,
+        "dr4_plx_raw_mas": 0.7905,
+        "dr4_plx_err_mas": 0.2276,
+        "dr4_plx_bias_mas": -0.047,
+        "dr4_plx_corr_mas": 0.8375,
+        "dr4_plx_snr": 3.68,
+        "d_dr4_invplx_kpc": 1.194,
+        "d_adopted_kpc": 0.933,
+        "d_adopted_err_kpc": 0.12,
+        "dr4_ruwe": 0.9912,
+        "dr4_aen_mas": 0.0,
+        "dr4_ipd_multi_peak": 0,
+        "dr4_pm_mas_yr": 7.716,
+        "pd_shklovskii_e16": 1.032,
+        "pd_galactic_e16": 0.063,
+        "pd_kinematic_total_e16": 1.095,
+        "pd_kinematic_invplx_e16": 1.403,
+        "kinematic_frac_of_obs": 1.2117e-05,
+        "kinematic_frac_of_gr": 1.4221e-05,
+        "mc_model": 0.29939,
+        "mc_model_err": 0.01125,
+        "pd_gr_model_e12": -7.7026,
+        "pd_gr_model_err_e12": 0.4822,
+        "kappa_tidal_resid": 0.1737,
+        "kappa_tidal_err": 0.0759,
+        "lisa_4yr": {
+          "convention": "Two-channel sky- and polarization-averaged unilateral PSD S_n (Robson+2019 Eqs. 9-18, low-f 3/10): h_c = A*sqrt(4*f*T*F_i), rho = h_c/sqrt(f*S_n).",
+          "uncertainty_note": "Illustrative quadrature combining adopted distance error, (5/3)*sigma(M_c,eq), and a unilateral 1-degree inclination sensitivity (not a full joint posterior).",
+          "f_gw_mHz": 2.6137,
+          "A_gw_eq_1e23": 19.007,
+          "h_c_4yr_2ch": 1.1013e-19,
+          "h_noise_lisa": 1.125e-21,
+          "snr_4yr_2ch_mc_eq": 97.89,
+          "snr_4yr_2ch_mc_eq_sens_err": 12.7,
+          "snr_4yr_2ch_mc_model": 83.41,
+          "snr_4yr_2ch_d_dr4": 76.48,
+          "mc_eq_Msun": 0.32958
+        }
+      },
+      "sensitivity": {
+        "exposure_model_ablation": {
+          "template_used": "eclipse",
+          "afg_9ccd_primary_e12": -9.0402,
+          "afg_clean_af1_9_flags_e12": -9.044,
+          "legacy_4p4s_local_e12": -8.991,
+          "ccd_individual_gccd_e12": -9.011
+        }
+      },
+      "monte_carlo": null,
+      "extra_diagnostics": {
+        "brown2026_pivot_period_check": {
+          "pivot_bjd_tdb": 2457753.375617,
+          "P_r3_at_pivot_s": 765.20490241,
+          "P_r3_local_err_us": 12.26,
+          "P_lit_s": 765.2048862,
+          "P_lit_err_us": 3.6,
+          "diff_us": 16.21,
+          "z_score": 1.27
+        }
+      },
+      "oc_points": [
+        {
+          "bin": "PS1 2010-14",
+          "facility": "PS1",
+          "n_obs": 50,
+          "year_eff": 2012.367,
+          "bjd_eff": 2456062.05546,
+          "oc_s": -536.75,
+          "oc_err_s": 3.83,
+          "pred_gr_s": -538.28,
+          "resid_s": 1.53
+        },
+        {
+          "bin": "DR4 2014-17",
+          "facility": "Gaia",
+          "n_obs": 23,
+          "year_eff": 2016.664,
+          "bjd_eff": 2457631.58286,
+          "oc_s": -152.79,
+          "oc_err_s": 4.59,
+          "pred_gr_s": -151.26,
+          "resid_s": -1.53
+        },
+        {
+          "bin": "DR4 2017-20",
+          "facility": "Gaia",
+          "n_obs": 37,
+          "year_eff": 2018.49,
+          "bjd_eff": 2458298.48608,
+          "oc_s": -53.34,
+          "oc_err_s": 3.83,
+          "pred_gr_s": -52.58,
+          "resid_s": -0.77
+        },
+        {
+          "bin": "ZTF 2018-19",
+          "facility": "ZTF",
+          "n_obs": 495,
+          "year_eff": 2019.495,
+          "bjd_eff": 2458665.41499,
+          "oc_s": -16.54,
+          "oc_err_s": 3.06,
+          "pred_gr_s": -15.01,
+          "resid_s": -1.53
+        },
+        {
+          "bin": "ZTF 2020-21",
+          "facility": "ZTF",
+          "n_obs": 304,
+          "year_eff": 2020.884,
+          "bjd_eff": 2459172.92425,
+          "oc_s": 19.67,
+          "oc_err_s": 3.06,
+          "pred_gr_s": 17.38,
+          "resid_s": 2.3
+        },
+        {
+          "bin": "ZTF 2022-23",
+          "facility": "ZTF",
+          "n_obs": 267,
+          "year_eff": 2023.172,
+          "bjd_eff": 2460008.44671,
+          "oc_s": 18.93,
+          "oc_err_s": 5.74,
+          "pred_gr_s": 21.22,
+          "resid_s": -2.3
+        },
+        {
+          "bin": "ZTF 2024-26",
+          "facility": "ZTF",
+          "n_obs": 196,
+          "year_eff": 2024.669,
+          "bjd_eff": 2460555.17893,
+          "oc_s": -7.29,
+          "oc_err_s": 4.59,
+          "pred_gr_s": -9.59,
+          "resid_s": 2.3
+        }
+      ],
+      "rival_separation_forecasts": [],
+      "future_predictions": {
+        "yr_2028": {
+          "year": 2028.0,
+          "cycle_E_from_tref": 417823,
+          "oc_vs_ztf_linear_s": -172.78,
+          "oc_local_1sigma_full_cov_s": 8.61,
+          "example_primary_eclipse_bjd_tdb": 2461771.99942618
+        },
+        "yr_2030": {
+          "year": 2030.0,
+          "cycle_E_from_tref": 500305,
+          "oc_vs_ztf_linear_s": -333.48,
+          "oc_local_1sigma_full_cov_s": 12.58,
+          "example_primary_eclipse_bjd_tdb": 2462502.50114301
+        }
+      }
+    },
+    "PTF_J0533_0209": {
+      "name": "PTF J0533+0209",
+      "role": "BENCHMARK_GR",
+      "mode": "ellip",
+      "n_facilities": 3,
+      "facility_counts": {
+        "ztf": 884,
+        "dr4": 56,
+        "ps1": 53
+      },
+      "dr4_afg_reconstruction": {
+        "n_transits": 56,
+        "n_af_ccds": 482,
+        "af_to_g_max_rel_err": 6.982507e-08
+      },
+      "geom_ztf_blind": [
+        0.07,
+        0.015,
+        0.07,
+        0.015
+      ],
+      "ztf_only": {
+        "N": 884,
+        "span_yr": 7.5681,
+        "tref_bjd": 2458248.4518142873,
+        "P_s_fit": 1233.972420976,
+        "f0_d": 70.01777230295453,
+        "ph0": 0.0,
+        "f0_zero_d": 70.01777282357355,
+        "ph0_zero": 0.0,
+        "pd_e12": -0.0798,
+        "sig_lo_e12": 2.7019,
+        "sig_hi_e12": 2.7272,
+        "sig_sym_e12": 2.7146,
+        "dchi2_vs_0": 0.001,
+        "sqrt_delta": 0.029,
+        "chi2_min": 1430.479,
+        "chi2_zero": 1430.481,
+        "dof": 868,
+        "rchi2": 1.648,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.03112,
+        "mc_gw_eq_lo": 0.03108,
+        "mc_gw_eq_hi": 0.23092
+      },
+      "ztf_dr4": {
+        "N": 940,
+        "span_yr": 11.0992,
+        "tref_bjd": 2458248.4518142873,
+        "P_s_fit": 1233.972862497,
+        "f0_d": 70.01774725026732,
+        "ph0": 0.0,
+        "f0_zero_d": 70.01776947264854,
+        "ph0_zero": 0.0,
+        "pd_e12": -3.7398,
+        "sig_lo_e12": 1.5671,
+        "sig_hi_e12": 1.5736,
+        "sig_sym_e12": 1.5704,
+        "dchi2_vs_0": 5.55,
+        "sqrt_delta": 2.356,
+        "chi2_min": 1464.94,
+        "chi2_zero": 1473.806,
+        "dof": 917,
+        "rchi2": 1.5975,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.31296,
+        "mc_gw_eq_lo": 0.08743,
+        "mc_gw_eq_hi": 0.07313
+      },
+      "full": {
+        "N": 993,
+        "span_yr": 14.8964,
+        "tref_bjd": 2458248.4518142873,
+        "P_s_fit": 1233.97284542,
+        "f0_d": 70.0177482192573,
+        "ph0": 0.0,
+        "f0_zero_d": 70.01776823201746,
+        "ph0_zero": 0.0,
+        "pd_e12": -3.573,
+        "sig_lo_e12": 1.1465,
+        "sig_hi_e12": 1.1643,
+        "sig_sym_e12": 1.1554,
+        "dchi2_vs_0": 9.185,
+        "sqrt_delta": 3.031,
+        "chi2_min": 1523.796,
+        "chi2_zero": 1538.329,
+        "dof": 963,
+        "rchi2": 1.5823,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": 397.55,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            5.863742113371754e-11,
+            0.0,
+            7.412823699018998e-18
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            7.412823699018998e-18,
+            0.0,
+            1.3313002767416939e-24
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 7.65751,
+          "sigma_ph0_s_h10": 0.0,
+          "sigma_pd_1e12_h10": 1.15382,
+          "sigma_pd_1e12_h20": 1.15362,
+          "max_step_halving_rel_diff": 0.00024
+        },
+        "mc_gw_eq": 0.30451,
+        "mc_gw_eq_lo": 0.06416,
+        "mc_gw_eq_hi": 0.05534
+      },
+      "external_t0_check": null,
+      "physics": {
+        "galactic_l_deg": 201.801,
+        "galactic_b_deg": -16.224,
+        "dr4_plx_raw_mas": 0.5384,
+        "dr4_plx_err_mas": 0.1916,
+        "dr4_plx_bias_mas": -0.0505,
+        "dr4_plx_corr_mas": 0.5888,
+        "dr4_plx_snr": 3.07,
+        "d_dr4_invplx_kpc": 1.698,
+        "d_adopted_kpc": 1.74,
+        "d_adopted_err_kpc": 0.2,
+        "dr4_ruwe": 0.9872,
+        "dr4_aen_mas": 0.0,
+        "dr4_ipd_multi_peak": 0,
+        "dr4_pm_mas_yr": 3.772,
+        "pd_shklovskii_e16": 0.742,
+        "pd_galactic_e16": -0.755,
+        "pd_kinematic_total_e16": -0.013,
+        "pd_kinematic_invplx_e16": -0.026,
+        "kinematic_frac_of_obs": 3.701e-07,
+        "kinematic_frac_of_gr": 4.3833e-07,
+        "mc_model": 0.27512,
+        "mc_model_err": 0.02857,
+        "pd_gr_model_e12": -3.0169,
+        "pd_gr_model_err_e12": 0.5222,
+        "kappa_tidal_resid": 0.1843,
+        "kappa_tidal_err": 0.4344,
+        "lisa_4yr": {
+          "convention": "Two-channel sky- and polarization-averaged unilateral PSD S_n (Robson+2019 Eqs. 9-18, low-f 3/10): h_c = A*sqrt(4*f*T*F_i), rho = h_c/sqrt(f*S_n).",
+          "uncertainty_note": "Illustrative quadrature combining adopted distance error, (5/3)*sigma(M_c,eq), and a unilateral 1-degree inclination sensitivity (not a full joint posterior).",
+          "f_gw_mHz": 1.6208,
+          "A_gw_eq_1e23": 6.496,
+          "h_c_4yr_2ch": 3.6369e-20,
+          "h_noise_lisa": 3.3837e-21,
+          "snr_4yr_2ch_mc_eq": 10.75,
+          "snr_4yr_2ch_mc_eq_sens_err": 3.73,
+          "snr_4yr_2ch_mc_model": 9.08,
+          "snr_4yr_2ch_d_dr4": 11.01,
+          "mc_eq_Msun": 0.30451
+        }
+      },
+      "sensitivity": {
+        "exposure_model_ablation": {
+          "template_used": "ellip",
+          "afg_9ccd_primary_e12": -3.573,
+          "afg_clean_af1_9_flags_e12": -3.186,
+          "legacy_4p4s_local_e12": -3.555,
+          "ccd_individual_gccd_e12": -3.708
+        }
+      },
+      "monte_carlo": null,
+      "extra_diagnostics": {
+        "fourier_k4_sensitivity": {
+          "pd_e12": -4.0997,
+          "sig_sym_e12": 1.1299,
+          "sqrt_delta": 3.235
+        }
+      },
+      "oc_points": [
+        {
+          "bin": "PS1 2010-14",
+          "facility": "PS1",
+          "n_obs": 53,
+          "year_eff": 2013.453,
+          "bjd_eff": 2456458.78164,
+          "oc_s": -88.95,
+          "oc_err_s": 9.87,
+          "pred_gr_s": -88.95,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "DR4 2014-17",
+          "facility": "Gaia",
+          "n_obs": 41,
+          "year_eff": 2016.59,
+          "bjd_eff": 2457604.65883,
+          "oc_s": -25.26,
+          "oc_err_s": 6.79,
+          "pred_gr_s": -24.03,
+          "resid_s": -1.23
+        },
+        {
+          "bin": "DR4 2017-20",
+          "facility": "Gaia",
+          "n_obs": 15,
+          "year_eff": 2018.392,
+          "bjd_eff": 2458262.67359,
+          "oc_s": 5.37,
+          "oc_err_s": 11.72,
+          "pred_gr_s": 0.43,
+          "resid_s": 4.94
+        },
+        {
+          "bin": "ZTF 2018-19",
+          "facility": "ZTF",
+          "n_obs": 263,
+          "year_eff": 2019.187,
+          "bjd_eff": 2458553.07106,
+          "oc_s": 9.48,
+          "oc_err_s": 7.4,
+          "pred_gr_s": 8.25,
+          "resid_s": 1.23
+        },
+        {
+          "bin": "ZTF 2020-21",
+          "facility": "ZTF",
+          "n_obs": 294,
+          "year_eff": 2020.894,
+          "bjd_eff": 2459176.51198,
+          "oc_s": 21.34,
+          "oc_err_s": 6.79,
+          "pred_gr_s": 18.87,
+          "resid_s": 2.47
+        },
+        {
+          "bin": "ZTF 2022-23",
+          "facility": "ZTF",
+          "n_obs": 169,
+          "year_eff": 2023.247,
+          "bjd_eff": 2460035.97314,
+          "oc_s": 4.93,
+          "oc_err_s": 8.64,
+          "pred_gr_s": 19.74,
+          "resid_s": -14.81
+        },
+        {
+          "bin": "ZTF 2024-26",
+          "facility": "ZTF",
+          "n_obs": 158,
+          "year_eff": 2024.942,
+          "bjd_eff": 2460655.18725,
+          "oc_s": 20.34,
+          "oc_err_s": 9.25,
+          "pred_gr_s": 10.47,
+          "resid_s": 9.87
+        }
+      ],
+      "rival_separation_forecasts": [],
+      "future_predictions": {
+        "yr_2028": {
+          "year": 2028.0,
+          "cycle_E_from_tref": 246711,
+          "oc_vs_ztf_linear_s": -27.2,
+          "oc_local_1sigma_full_cov_s": 23.78,
+          "example_primary_eclipse_bjd_tdb": 2461771.99973659
+        },
+        "yr_2030": {
+          "year": 2030.0,
+          "cycle_E_from_tref": 297859,
+          "oc_vs_ztf_linear_s": -66.43,
+          "oc_local_1sigma_full_cov_s": 36.67,
+          "example_primary_eclipse_bjd_tdb": 2462502.49952472
+        }
+      }
+    },
+    "Gaia22ayj": {
+      "name": "Gaia22ayj",
+      "role": "POSITIVE_BENCHMARK_EXT",
+      "mode": "pulsar",
+      "n_facilities": 2,
+      "facility_counts": {
+        "ztf": 359,
+        "dr4": 95,
+        "ps1": 0
+      },
+      "dr4_afg_reconstruction": {
+        "n_transits": 95,
+        "n_af_ccds": 829,
+        "af_to_g_max_rel_err": 9.901928e-08
+      },
+      "geom_ztf_blind": [
+        0.07,
+        0.015,
+        0.07,
+        0.015
+      ],
+      "ztf_only": {
+        "N": 359,
+        "span_yr": 6.4411,
+        "tref_bjd": 2458886.438353451,
+        "P_s_fit": 561.522397981,
+        "f0_d": 153.86741528135485,
+        "ph0": 0.0,
+        "f0_zero_d": 153.86735936798632,
+        "ph0_zero": 0.0,
+        "pd_e12": 3.7754,
+        "sig_lo_e12": 0.3406,
+        "sig_hi_e12": 0.3405,
+        "sig_sym_e12": 0.3406,
+        "dchi2_vs_0": 115.249,
+        "sqrt_delta": 10.735,
+        "chi2_min": 3302.426,
+        "chi2_zero": 4425.146,
+        "dof": 339,
+        "rchi2": 9.7417,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.0,
+        "mc_gw_eq_lo": 0.0,
+        "mc_gw_eq_hi": 0.0
+      },
+      "ztf_dr4": {
+        "N": 454,
+        "span_yr": 10.3776,
+        "tref_bjd": 2458886.438353451,
+        "P_s_fit": 561.522459996,
+        "f0_d": 153.86739828829695,
+        "ph0": 0.0,
+        "f0_zero_d": 153.86736404244414,
+        "ph0_zero": 0.0,
+        "pd_e12": 2.7223,
+        "sig_lo_e12": 0.249,
+        "sig_hi_e12": 0.2561,
+        "sig_sym_e12": 0.2525,
+        "dchi2_vs_0": 97.363,
+        "sqrt_delta": 9.867,
+        "chi2_min": 7860.908,
+        "chi2_zero": 9661.767,
+        "dof": 425,
+        "rchi2": 18.4963,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": 626.39,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            1.8882782674344215e-11,
+            0.0,
+            7.290057432732433e-19
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            7.290057432732433e-19,
+            0.0,
+            6.340973355463273e-26
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 4.34543,
+          "sigma_ph0_s_h10": 0.0,
+          "sigma_pd_1e12_h10": 0.25181,
+          "sigma_pd_1e12_h20": 0.25178,
+          "max_step_halving_rel_diff": 0.00015
+        },
+        "mc_gw_eq": 0.0,
+        "mc_gw_eq_lo": 0.0,
+        "mc_gw_eq_hi": 0.0
+      },
+      "full": {
+        "N": 454,
+        "span_yr": 10.3776,
+        "tref_bjd": 2458886.438353451,
+        "P_s_fit": 561.522459996,
+        "f0_d": 153.86739828829695,
+        "ph0": 0.0,
+        "f0_zero_d": 153.86736404244414,
+        "ph0_zero": 0.0,
+        "pd_e12": 2.7223,
+        "sig_lo_e12": 0.249,
+        "sig_hi_e12": 0.2561,
+        "sig_sym_e12": 0.2525,
+        "dchi2_vs_0": 97.363,
+        "sqrt_delta": 9.867,
+        "chi2_min": 7860.908,
+        "chi2_zero": 9661.767,
+        "dof": 425,
+        "rchi2": 18.4963,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": 626.39,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            1.8882782674344215e-11,
+            0.0,
+            7.290057432732433e-19
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            7.290057432732433e-19,
+            0.0,
+            6.340973355463273e-26
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 4.34543,
+          "sigma_ph0_s_h10": 0.0,
+          "sigma_pd_1e12_h10": 0.25181,
+          "sigma_pd_1e12_h20": 0.25178,
+          "max_step_halving_rel_diff": 0.00015
+        },
+        "mc_gw_eq": 0.0,
+        "mc_gw_eq_lo": 0.0,
+        "mc_gw_eq_hi": 0.0
+      },
+      "external_t0_check": null,
+      "physics": {
+        "galactic_l_deg": 243.938,
+        "galactic_b_deg": 8.802,
+        "dr4_plx_raw_mas": 0.2414,
+        "dr4_plx_err_mas": 0.1637,
+        "dr4_plx_bias_mas": -0.0521,
+        "dr4_plx_corr_mas": 0.2935,
+        "dr4_plx_snr": 1.79,
+        "d_dr4_invplx_kpc": 3.407,
+        "d_adopted_kpc": 2.5,
+        "d_adopted_err_kpc": 1.2,
+        "dr4_ruwe": 1.0211,
+        "dr4_aen_mas": 0.0,
+        "dr4_ipd_multi_peak": 0,
+        "dr4_pm_mas_yr": 4.886,
+        "pd_shklovskii_e16": 0.814,
+        "pd_galactic_e16": -0.841,
+        "pd_kinematic_total_e16": -0.027,
+        "pd_kinematic_invplx_e16": 0.139,
+        "kinematic_frac_of_obs": 9.899e-07,
+        "kinematic_frac_of_gr": null,
+        "mc_model": null,
+        "mc_model_err": null,
+        "pd_gr_model_e12": null,
+        "pd_gr_model_err_e12": null,
+        "kappa_tidal_resid": null,
+        "kappa_tidal_err": null,
+        "lisa_4yr": null
+      },
+      "sensitivity": {
+        "exposure_model_ablation": {
+          "template_used": "pulsar",
+          "afg_9ccd_primary_e12": 2.7223,
+          "afg_clean_af1_9_flags_e12": 2.142,
+          "legacy_4p4s_local_e12": 2.718,
+          "ccd_individual_gccd_e12": 2.912
+        }
+      },
+      "monte_carlo": null,
+      "extra_diagnostics": {
+        "outburst_and_ps1_diagnostics": {
+          "outburst_mjd_utc": 59641.0,
+          "dr4_last_epoch_year": 2019.923,
+          "pre_outburst_fit": {
+            "N": 347,
+            "pd_e12": 1.949,
+            "sig_sym_e12": 0.5453,
+            "dchi2_vs_0": 11.857,
+            "sqrt_delta": 3.443
+          },
+          "post_outburst_fit": {
+            "N": 107,
+            "pd_e12": 1.3613,
+            "sig_sym_e12": 4.2155,
+            "dchi2_vs_0": 0.104
+          },
+          "phase_jump_model": {
+            "pd_e12": 2.805,
+            "jump_s": 5.12,
+            "scaled_dchi2_improve": 0.45
+          },
+          "phase_jump_plus_freq_step_model": {
+            "pd_e12": 2.005,
+            "jump_s": 5.32,
+            "scaled_dchi2_improve": 4.464
+          },
+          "null_pdot0_jump_plus_freq_step_rival": {
+            "scaled_dchi2_vs_smooth": 8.04
+          },
+          "ps1_exploratory_check": {
+            "n_ps1": 33,
+            "span_yr": 15.2899,
+            "pd_e12": 2.9567,
+            "sig_sym_e12": 0.2185,
+            "sqrt_delta": 12.096,
+            "rchi2": 20.1073
+          }
+        }
+      },
+      "oc_points": [
+        {
+          "bin": "DR4 2014-16",
+          "facility": "Gaia",
+          "n_obs": 38,
+          "year_eff": 2015.564,
+          "bjd_eff": 2457229.6996,
+          "oc_s": 88.68,
+          "oc_err_s": 4.49,
+          "pred_gr_s": 85.88,
+          "resid_s": 2.81
+        },
+        {
+          "bin": "DR4 2016-18",
+          "facility": "Gaia",
+          "n_obs": 33,
+          "year_eff": 2017.32,
+          "bjd_eff": 2457871.13841,
+          "oc_s": 17.82,
+          "oc_err_s": 5.05,
+          "pred_gr_s": 40.84,
+          "resid_s": -23.02
+        },
+        {
+          "bin": "DR4 2018-20",
+          "facility": "Gaia",
+          "n_obs": 24,
+          "year_eff": 2018.937,
+          "bjd_eff": 2458461.73229,
+          "oc_s": 22.09,
+          "oc_err_s": 3.93,
+          "pred_gr_s": 12.55,
+          "resid_s": 9.55
+        },
+        {
+          "bin": "ZTF 2018-20",
+          "facility": "ZTF",
+          "n_obs": 165,
+          "year_eff": 2019.043,
+          "bjd_eff": 2458500.47473,
+          "oc_s": 13.38,
+          "oc_err_s": 1.4,
+          "pred_gr_s": 11.13,
+          "resid_s": 2.25
+        },
+        {
+          "bin": "ZTF 2020-22pre",
+          "facility": "ZTF",
+          "n_obs": 87,
+          "year_eff": 2021.062,
+          "bjd_eff": 2459238.04016,
+          "oc_s": -9.94,
+          "oc_err_s": 2.81,
+          "pred_gr_s": -5.45,
+          "resid_s": -4.49
+        },
+        {
+          "bin": "ZTF 2022post-23",
+          "facility": "ZTF",
+          "n_obs": 44,
+          "year_eff": 2023.126,
+          "bjd_eff": 2459991.59966,
+          "oc_s": -6.54,
+          "oc_err_s": 4.21,
+          "pred_gr_s": -2.05,
+          "resid_s": -4.49
+        },
+        {
+          "bin": "ZTF 2024-25",
+          "facility": "ZTF",
+          "n_obs": 63,
+          "year_eff": 2024.828,
+          "bjd_eff": 2460613.24654,
+          "oc_s": 17.9,
+          "oc_err_s": 3.65,
+          "pred_gr_s": 16.22,
+          "resid_s": 1.68
+        }
+      ],
+      "rival_separation_forecasts": [],
+      "future_predictions": {
+        "yr_2028": {
+          "year": 2028.0,
+          "cycle_E_from_tref": 443994,
+          "oc_vs_ztf_linear_s": 87.61,
+          "oc_local_1sigma_full_cov_s": 10.63,
+          "example_primary_eclipse_bjd_tdb": 2461772.00263324
+        },
+        "yr_2030": {
+          "year": 2030.0,
+          "cycle_E_from_tref": 556394,
+          "oc_vs_ztf_linear_s": 157.59,
+          "oc_local_1sigma_full_cov_s": 17.31,
+          "example_primary_eclipse_bjd_tdb": 2462502.50275415
+        }
+      }
+    },
+    "ZTF_J0643_0318": {
+      "name": "ZTF J0643+0318",
+      "role": "ACCRETING_CONTROL",
+      "mode": "eclipse",
+      "n_facilities": 3,
+      "facility_counts": {
+        "ztf": 972,
+        "dr4": 82,
+        "ps1": 36
+      },
+      "dr4_afg_reconstruction": {
+        "n_transits": 82,
+        "n_af_ccds": 719,
+        "af_to_g_max_rel_err": 9.671267e-08
+      },
+      "geom_ztf_blind": [
+        0.1673,
+        0.0389,
+        0.1641,
+        0.0
+      ],
+      "ztf_only": {
+        "N": 972,
+        "span_yr": 7.5218,
+        "tref_bjd": 2458250.479628834,
+        "P_s_fit": 2214.807951421,
+        "f0_d": 39.01015433168868,
+        "ph0": 0.333009009064499,
+        "f0_zero_d": 39.01015388040266,
+        "ph0_zero": 0.3328121184174403,
+        "pd_e12": 0.2268,
+        "sig_lo_e12": 1.4952,
+        "sig_hi_e12": 1.4925,
+        "sig_sym_e12": 1.4938,
+        "dchi2_vs_0": 0.023,
+        "sqrt_delta": 0.152,
+        "chi2_min": 2064.448,
+        "chi2_zero": 2064.498,
+        "dof": 954,
+        "rchi2": 2.164,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.0,
+        "mc_gw_eq_lo": 0.0,
+        "mc_gw_eq_hi": 0.0
+      },
+      "ztf_dr4": {
+        "N": 1054,
+        "span_yr": 11.0447,
+        "tref_bjd": 2458250.479628834,
+        "P_s_fit": 2214.807950671,
+        "f0_d": 39.01015434490099,
+        "ph0": 0.33302277050701357,
+        "f0_zero_d": 39.01015403293304,
+        "ph0_zero": 0.33300299606241385,
+        "pd_e12": 0.2233,
+        "sig_lo_e12": 0.6709,
+        "sig_hi_e12": 0.6747,
+        "sig_sym_e12": 0.6728,
+        "dchi2_vs_0": 0.111,
+        "sqrt_delta": 0.334,
+        "chi2_min": 2288.307,
+        "chi2_zero": 2288.554,
+        "dof": 1030,
+        "rchi2": 2.2217,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": null,
+        "cov_3x3_f0_ph0_pd": null,
+        "cov_rescaled_diag": null,
+        "mc_gw_eq": 0.0,
+        "mc_gw_eq_lo": 0.0,
+        "mc_gw_eq_hi": 0.0
+      },
+      "full": {
+        "N": 1090,
+        "span_yr": 14.7927,
+        "tref_bjd": 2458250.479628834,
+        "P_s_fit": 2214.808203193,
+        "f0_d": 39.01014989714447,
+        "ph0": 0.3324701346460213,
+        "f0_zero_d": 39.010151156579376,
+        "ph0_zero": 0.3301031728696139,
+        "pd_e12": -2.6657,
+        "sig_lo_e12": 0.3457,
+        "sig_hi_e12": 0.3454,
+        "sig_sym_e12": 0.3456,
+        "dchi2_vs_0": 56.805,
+        "sqrt_delta": 7.537,
+        "chi2_min": 2580.158,
+        "chi2_zero": 2718.427,
+        "dof": 1060,
+        "rchi2": 2.4341,
+        "alias_dchi2": null,
+        "rival_modes": [],
+        "cycle_alias_pm10_min_dchi2": 11431.06,
+        "cov_3x3_f0_ph0_pd": [
+          [
+            2.1783539455111402e-13,
+            7.559678225378756e-11,
+            4.950873404209218e-20
+          ],
+          [
+            7.559678225378755e-11,
+            4.2790324407784246e-07,
+            -1.151418804064198e-16
+          ],
+          [
+            4.950873404209218e-20,
+            -1.151418804064198e-16,
+            1.1922639857726817e-25
+          ]
+        ],
+        "cov_rescaled_diag": {
+          "sigma_f0_1e6_d_h10": 0.46673,
+          "sigma_ph0_s_h10": 1.4488,
+          "sigma_pd_1e12_h10": 0.34529,
+          "sigma_pd_1e12_h20": 0.34527,
+          "max_step_halving_rel_diff": 0.00045
+        },
+        "mc_gw_eq": 0.45846,
+        "mc_gw_eq_lo": 0.03662,
+        "mc_gw_eq_hi": 0.0348
+      },
+      "external_t0_check": null,
+      "physics": {
+        "galactic_l_deg": 209.097,
+        "galactic_b_deg": -0.23,
+        "dr4_plx_raw_mas": 0.3156,
+        "dr4_plx_err_mas": 0.1199,
+        "dr4_plx_bias_mas": -0.0551,
+        "dr4_plx_corr_mas": 0.3708,
+        "dr4_plx_snr": 3.09,
+        "d_dr4_invplx_kpc": 2.697,
+        "d_adopted_kpc": 2.13,
+        "d_adopted_err_kpc": 1.1,
+        "dr4_ruwe": 0.9473,
+        "dr4_aen_mas": 0.0,
+        "dr4_ipd_multi_peak": 0,
+        "dr4_pm_mas_yr": 1.107,
+        "pd_shklovskii_e16": 0.14,
+        "pd_galactic_e16": 2.103,
+        "pd_kinematic_total_e16": 2.244,
+        "pd_kinematic_invplx_e16": 2.778,
+        "kinematic_frac_of_obs": 8.4163e-05,
+        "kinematic_frac_of_gr": null,
+        "mc_model": null,
+        "mc_model_err": null,
+        "pd_gr_model_e12": null,
+        "pd_gr_model_err_e12": null,
+        "kappa_tidal_resid": null,
+        "kappa_tidal_err": null,
+        "lisa_4yr": null
+      },
+      "sensitivity": {
+        "exposure_model_ablation": {
+          "template_used": "eclipse",
+          "afg_9ccd_primary_e12": -2.6657,
+          "afg_clean_af1_9_flags_e12": -2.665,
+          "legacy_4p4s_local_e12": -2.654,
+          "ccd_individual_gccd_e12": -2.52
+        }
+      },
+      "monte_carlo": null,
+      "extra_diagnostics": {
+        "control_power_and_offset": {
+          "method": "Continuous analytic-Jacobian multi-start solver on 30-day block sign-flip residuals (150 trials per p)",
+          "simultaneous_linear_plus_ps1_offset": {
+            "ps1_offset_s": -33.61,
+            "chi2": 2637.73
+          },
+          "simultaneous_quad_plus_ps1_offset": {
+            "pd_e12": -2.686,
+            "ps1_offset_s": 0.73,
+            "chi2": 2580.06,
+            "chi2_improve_vs_quad_no_offset": 0.09
+          },
+          "zg_block_null_95pct_interval_e12": [
+            -1.421,
+            1.36
+          ],
+          "zg_injection_power_curve": {
+            "p_-3e12": {
+              "n_trials": 150,
+              "n_detected_delta_gt_9_right_sign": 144,
+              "detection_frac": 0.96,
+              "wilson_95ci": [
+                0.9155,
+                0.9815
+              ]
+            },
+            "p_-2e12": {
+              "n_trials": 150,
+              "n_detected_delta_gt_9_right_sign": 88,
+              "detection_frac": 0.5867,
+              "wilson_95ci": [
+                0.5067,
+                0.6623
+              ]
+            },
+            "p_-1e12": {
+              "n_trials": 150,
+              "n_detected_delta_gt_9_right_sign": 11,
+              "detection_frac": 0.0733,
+              "wilson_95ci": [
+                0.0414,
+                0.1265
+              ]
+            },
+            "p_+0e12": {
+              "n_trials": 150,
+              "n_detected_delta_gt_9_right_sign": 0,
+              "detection_frac": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.025
+              ]
+            },
+            "p_+1e12": {
+              "n_trials": 150,
+              "n_detected_delta_gt_9_right_sign": 14,
+              "detection_frac": 0.0933,
+              "wilson_95ci": [
+                0.0564,
+                0.1506
+              ]
+            },
+            "p_+2e12": {
+              "n_trials": 150,
+              "n_detected_delta_gt_9_right_sign": 90,
+              "detection_frac": 0.6,
+              "wilson_95ci": [
+                0.52,
+                0.675
+              ]
+            },
+            "p_+3e12": {
+              "n_trials": 150,
+              "n_detected_delta_gt_9_right_sign": 138,
+              "detection_frac": 0.92,
+              "wilson_95ci": [
+                0.8654,
+                0.9536
+              ]
+            }
+          },
+          "interpretation_note": "Continuous Z+G control calibration yields per-sign empirical power at p=-3 and p=+3 (with Wilson 95% CIs); moderate power at +/-2 and low sensitivity at +/-1; PS1 2010-2014 phase offset is model-conditioned and not uniquely attributed to an accretion disk."
+        }
+      },
+      "oc_points": [
+        {
+          "bin": "PS1 2010-14",
+          "facility": "PS1",
+          "n_obs": 36,
+          "year_eff": 2013.028,
+          "bjd_eff": 2456303.31617,
+          "oc_s": -37.65,
+          "oc_err_s": 3.32,
+          "pred_gr_s": 0.0,
+          "resid_s": -37.65
+        },
+        {
+          "bin": "DR4 2014-17",
+          "facility": "Gaia",
+          "n_obs": 21,
+          "year_eff": 2016.189,
+          "bjd_eff": 2457458.03034,
+          "oc_s": 2.21,
+          "oc_err_s": 3.32,
+          "pred_gr_s": 0.0,
+          "resid_s": 2.21
+        },
+        {
+          "bin": "DR4 2017-20",
+          "facility": "Gaia",
+          "n_obs": 61,
+          "year_eff": 2018.759,
+          "bjd_eff": 2458396.78192,
+          "oc_s": 0.0,
+          "oc_err_s": 2.21,
+          "pred_gr_s": 0.0,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2018-19",
+          "facility": "ZTF",
+          "n_obs": 229,
+          "year_eff": 2019.132,
+          "bjd_eff": 2458532.82565,
+          "oc_s": -2.21,
+          "oc_err_s": 1.11,
+          "pred_gr_s": 0.0,
+          "resid_s": -2.21
+        },
+        {
+          "bin": "ZTF 2020-21",
+          "facility": "ZTF",
+          "n_obs": 450,
+          "year_eff": 2020.541,
+          "bjd_eff": 2459047.45879,
+          "oc_s": 0.0,
+          "oc_err_s": 1.11,
+          "pred_gr_s": 0.0,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2022-23",
+          "facility": "ZTF",
+          "n_obs": 161,
+          "year_eff": 2023.061,
+          "bjd_eff": 2459968.10639,
+          "oc_s": 0.0,
+          "oc_err_s": 1.11,
+          "pred_gr_s": 0.0,
+          "resid_s": 0.0
+        },
+        {
+          "bin": "ZTF 2024-26",
+          "facility": "ZTF",
+          "n_obs": 132,
+          "year_eff": 2024.878,
+          "bjd_eff": 2460631.85635,
+          "oc_s": 0.0,
+          "oc_err_s": 2.21,
+          "pred_gr_s": 0.0,
+          "resid_s": 0.0
+        }
+      ],
+      "rival_separation_forecasts": [],
+      "future_predictions": {
+        "yr_2028": {
+          "year": 2028.0,
+          "cycle_E_from_tref": 137375,
+          "oc_vs_ztf_linear_s": -25.4,
+          "oc_local_1sigma_full_cov_s": 6.17,
+          "example_primary_eclipse_bjd_tdb": 2461772.00691542
+        },
+        "yr_2030": {
+          "year": 2030.0,
+          "cycle_E_from_tref": 165872,
+          "oc_vs_ztf_linear_s": -44.47,
+          "oc_local_1sigma_full_cov_s": 9.22,
+          "example_primary_eclipse_bjd_tdb": 2462502.5088119
+        }
+      }
+    }
+  },
+  "scale_v1_verdicts": {
+    "ZTF_J0722_1839_gw_decay": {
+      "class": "A",
+      "maturity": "E2",
+      "tag": "[PHYS]",
+      "label": "A \u00b7 E2 \u00b7 [PHYS]",
+      "rationale": "ZTF J0722-1839 yields dP/dt=-2.917e-12 s/s (sqrt(Delta)=11.67, Z+G=9.90) across 3 facilities; rival_mode_dchi2=none(unimodal); block_null_UL95=0.00994; GR_model_consistency=-0.11sigma; benchmarks=PASS."
+    },
+    "ZTF_J2029_1534_gw_decay": {
+      "class": "A",
+      "maturity": "E1",
+      "tag": "[PHYS]",
+      "label": "A \u00b7 E1 \u00b7 [PHYS]",
+      "rationale": "ZTF J2029+1534 yields dP/dt=-2.898e-12 s/s (sqrt(Delta)=5.40, Z+G=4.94) across 3 facilities; rival_mode_dchi2=1.93; block_null_UL95=0.00994; GR_model_consistency=-0.11sigma; benchmarks=PASS; E1_gate=rival_mode_dchi2_lt_4."
+    },
+    "ZTF_J1749_0924_gw_decay": {
+      "class": "B",
+      "maturity": "E1",
+      "tag": "[PHYS]",
+      "label": "B \u00b7 E1 \u00b7 [PHYS]",
+      "rationale": "ZTF J1749+0924 yields dP/dt=-2.382e-12 s/s (sqrt(Delta)=4.53, Z+G=4.10) across 3 facilities; rival_mode_dchi2=none(unimodal); block_null_UL95=0.00994; GR_model_consistency=-0.41sigma; benchmarks=PASS; E1_gate=full_sqrt_delta_below_5."
+    },
+    "ZTF_J1901_5309_gw_decay": {
+      "class": "A",
+      "maturity": "E1",
+      "tag": "[PHYS]",
+      "label": "A \u00b7 E1 \u00b7 [PHYS]",
+      "rationale": "ZTF J1901+5309 yields dP/dt=-1.203e-12 s/s (sqrt(Delta)=9.24, Z+G=2.64) across 3 facilities; rival_mode_dchi2=none(unimodal); block_null_UL95=0.00994; GR_model_consistency=+0.02sigma; benchmarks=PASS; E1_gate=ztf_dr4_below_4."
+    },
+    "ZTF_J0538_1953_afg_timing": {
+      "class": "A",
+      "maturity": "E2",
+      "tag": "[PHYS]",
+      "label": "A \u00b7 E2 \u00b7 [PHYS]",
+      "rationale": "ZTF J0538+1953 9-CCD AF->G dP/dt=-8.607e-12 s/s (sqrt(Delta)=18.18, Z+G=15.84); retrospective CMO 8-minima rchi2(7dof)=0.75; HiPERCAM T0 |resid|=1.05s; GR_model_consistency=-1.39sigma; rival_mode_dchi2=81.04; block_null_UL95=0.00994; benchmarks=PASS."
+    },
+    "population_lisa_gr_consistency": {
+      "class": "B",
+      "maturity": "E1",
+      "tag": "[POP]",
+      "label": "B \u00b7 E1 \u00b7 [POP]",
+      "rationale": "Population GR consistency across 8 detached DWDs: alpha_8=-1.696+/-0.080 (z_GR=0.37, z_flat=21.2); 5-system subset excl. J1539/J0651/J0533: alpha_5=-1.832+/-0.209 (z_GR=0.79, z_flat=8.7); n_novel_E2=1; benchmarks=PASS; E1_gate=fewer_than_2_e2_novel_dwds."
+    },
+    "multi_observatory_clock_and_afg_standard": {
+      "class": "A",
+      "maturity": "E2",
+      "tag": "[INFRA]",
+      "label": "A \u00b7 E2 \u00b7 [INFRA]",
+      "rationale": "Multi-observatory clock & 9-CCD AF->G standard: Gaia DR4 TCB->TDB 5-bin dchi2=583.9, PS1 TAI vs UTC dchi2=52.8; AF->G flux parity max_rel=9.90193e-08 (<1e-7); pure-NumPy BJD_TDB real-timestamp max_RMS=32.34ms vs ERFA; 4 epoch-matched external T0 max|resid|=1.14s (J1749 excluded from anchor gate pending CHIMERA epoch); benchmarks=PASS."
+    },
+    "Gaia22ayj_pre_outburst_spindown": {
+      "class": "A",
+      "maturity": "E2",
+      "tag": "[OBJ]",
+      "label": "A \u00b7 E2 \u00b7 [OBJ]",
+      "rationale": "Gaia22ayj positive trend dP/dt=+2.722e-12 s/s (sqrt(Delta)=9.87) extended 3.94yr pre-outburst via Gaia DR4; pre-outburst sqrt(Delta)=3.44; dP/dt=0+jump+step rival penalized by +8.04; lit_agreement=-0.60sigma (pulse continuity across outburst not claimed); benchmarks=PASS."
+    },
+    "ZTF_J0643_0318_accreting_control": {
+      "class": "B",
+      "maturity": "E2",
+      "tag": "[NULL]",
+      "label": "B \u00b7 E2 \u00b7 [NULL]",
+      "rationale": "Accreting He-sdO+WD ZTF J0643+0318 Z+G conditional null (sqrt(Delta)=0.33) with continuous block-injection power 96.0% (-3) and 92.0% (+3; worst-sign 92.0%); descriptive PS1 simultaneous linear offset=-33.6s (origin open); benchmarks=PASS."
+    }
+  },
+  "gate_v0_live_snapshot": {
+    "checked_utc": "2026-12-20T15:29:33Z",
+    "ads_status": "UNAVAILABLE (novelty assessment provisional pending full NASA ADS verification)",
+    "skydex_origin_main_sha": "9c08f86e6382fd203a23bc6a66301b5d30b0c4bc",
+    "skydex_prs_inspected": 114,
+    "skydex_open_prs": 14,
+    "targets": {
+      "ZTF_J0722_1839": {
+        "name": "ZTF J0722-1839",
+        "skydex_git_hits": 0,
+        "skydex_git_files": [],
+        "skydex_pr_hits": 0,
+        "zenodo_hits": 0,
+        "zenodo_titles": [],
+        "arxiv_hits": 0,
+        "arxiv_ids": [],
+        "published_dPdt_overlap": false
+      },
+      "ZTF_J2029_1534": {
+        "name": "ZTF J2029+1534",
+        "skydex_git_hits": 0,
+        "skydex_git_files": [],
+        "skydex_pr_hits": 0,
+        "zenodo_hits": 0,
+        "zenodo_titles": [],
+        "arxiv_hits": 0,
+        "arxiv_ids": [],
+        "published_dPdt_overlap": false
+      },
+      "ZTF_J1749_0924": {
+        "name": "ZTF J1749+0924",
+        "skydex_git_hits": 0,
+        "skydex_git_files": [],
+        "skydex_pr_hits": 0,
+        "zenodo_hits": 0,
+        "zenodo_titles": [],
+        "arxiv_hits": 0,
+        "arxiv_ids": [],
+        "published_dPdt_overlap": false
+      },
+      "ZTF_J1901_5309": {
+        "name": "ZTF J1901+5309",
+        "skydex_git_hits": 3,
+        "skydex_git_files": [
+          "FETCH_HEAD:findings/code/ztf-three-ellipsoidal-compact-binaries/benchmarks.csv"
+        ],
+        "skydex_pr_hits": 0,
+        "zenodo_hits": 0,
+        "zenodo_titles": [],
+        "arxiv_hits": 1,
+        "arxiv_ids": [
+          "2004.00456v1"
+        ],
+        "published_dPdt_overlap": false
+      },
+      "ZTF_J0538_1953": {
+        "name": "ZTF J0538+1953",
+        "skydex_git_hits": 0,
+        "skydex_git_files": [],
+        "skydex_pr_hits": 0,
+        "zenodo_hits": 1,
+        "zenodo_titles": [
+          "An All-Sky 91,515-Star Gaia DR4 Census of Short-Timescale Blue Compact Variables: A 67.2-Minute Double-Eclipsing HW Vir Binary, an Ellipsoidal sdB+WD Candidate, and an Isolated ZZ Ceti Pulsator"
+        ],
+        "arxiv_hits": 1,
+        "arxiv_ids": [
+          "2511.01651v1"
+        ],
+        "published_dPdt_overlap": true
+      },
+      "ZTF_J0643_0318": {
+        "name": "ZTF J0643+0318",
+        "skydex_git_hits": 0,
+        "skydex_git_files": [],
+        "skydex_pr_hits": 0,
+        "zenodo_hits": 0,
+        "zenodo_titles": [],
+        "arxiv_hits": 0,
+        "arxiv_ids": [],
+        "published_dPdt_overlap": false
+      },
+      "Gaia22ayj": {
+        "name": "Gaia22ayj",
+        "skydex_git_hits": 0,
+        "skydex_git_files": [],
+        "skydex_pr_hits": 0,
+        "zenodo_hits": 0,
+        "zenodo_titles": [],
+        "arxiv_hits": 2,
+        "arxiv_ids": [
+          "2203.13975v1",
+          "2501.01490v1"
+        ],
+        "published_dPdt_overlap": true
+      },
+      "ZTF_J1539_5027": {
+        "name": "ZTF J1539+5027",
+        "skydex_git_hits": 5,
+        "skydex_git_files": [
+          "FETCH_HEAD:findings/code/ztf-three-ellipsoidal-compact-binaries/benchmarks.csv",
+          "FETCH_HEAD:findings/spherex-dr1-realtime-variable-ice-protostars.md",
+          "FETCH_HEAD:findings/spherex-euclid-j042312-wd-ultracool-dust.md",
+          "FETCH_HEAD:findings/white-dwarf-pairs-gw-decay-factor-21-correction.md"
+        ],
+        "skydex_pr_hits": 0,
+        "zenodo_hits": 1,
+        "zenodo_titles": [
+          "ZTF J1539+5027: Separation, Chirp Mass and Gravitational-Wave Inspiral Budget for a Seven-Minute Double White Dwarf"
+        ],
+        "arxiv_hits": 3,
+        "arxiv_ids": [
+          "2208.10831v2",
+          "2208.00863v2",
+          "2010.03555v2"
+        ],
+        "published_dPdt_overlap": true
+      },
+      "SDSS_J0651_2844": {
+        "name": "SDSS J0651+2844",
+        "skydex_git_hits": 2,
+        "skydex_git_files": [
+          "FETCH_HEAD:findings/followups/fashi-zoa-465-galaxies/code/unqueried-catalogue-crossmatch/tables/per_object_matches.csv",
+          "FETCH_HEAD:findings/white-dwarf-pairs-gw-decay-factor-21-correction.md"
+        ],
+        "skydex_pr_hits": 0,
+        "zenodo_hits": 1,
+        "zenodo_titles": [
+          "SDSS J0651+2844: Eclipse-Timing Decay, Chirp Mass and Merger Budget for a 12.75-Minute Pair"
+        ],
+        "arxiv_hits": 3,
+        "arxiv_ids": [
+          "1504.00007v1",
+          "2208.00863v2",
+          "1211.0624v2"
+        ],
+        "published_dPdt_overlap": true
+      },
+      "PTF_J0533_0209": {
+        "name": "PTF J0533+0209",
+        "skydex_git_hits": 0,
+        "skydex_git_files": [],
+        "skydex_pr_hits": 0,
+        "zenodo_hits": 0,
+        "zenodo_titles": [],
+        "arxiv_hits": 2,
+        "arxiv_ids": [
+          "2111.10069v1",
+          "1910.11389v2"
+        ],
+        "published_dPdt_overlap": true
+      }
+    }
+  }
+}

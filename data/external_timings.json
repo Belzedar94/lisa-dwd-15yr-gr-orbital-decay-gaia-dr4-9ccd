@@ -1,0 +1,139 @@
+{
+  "burdge2020_external_T0": {
+    "ZTF_J0722_1839": {
+      "instrument": "NTT/ULTRACAM",
+      "t0_bjd_tdb_mjd": 58874.1823868,
+      "t0_err_days": 1.1e-06,
+      "t0_err_s": 0.09504,
+      "p_cat_s": 1422.548655,
+      "p_cat_err_s": 7.1e-05,
+      "citation": "Burdge et al. 2020 (ApJ 905, 32, Table 3; arXiv:2009.02567)",
+      "notes": "Near-equal-depth twin DWD; primary/secondary identification can swap by P/2 between bands/templates; both primary and P/2 residuals reported."
+    },
+    "ZTF_J2029_1534": {
+      "instrument": "Palomar 200-in / CHIMERA",
+      "t0_bjd_tdb_mjd": 58757.255378,
+      "t0_err_days": 5.5e-05,
+      "t0_err_s": 4.752,
+      "p_cat_s": 1252.056499,
+      "p_cat_err_s": 4.1e-05,
+      "citation": "Burdge et al. 2020 (ApJ 905, 32, Table 3; arXiv:2009.02567)",
+      "notes": "CHIMERA high-speed eclipse mid-time."
+    },
+    "ZTF_J1749_0924": {
+      "instrument": "Palomar 200-in / CHIMERA",
+      "t0_bjd_tdb_mjd": 58634.41086,
+      "t0_err_days": 2e-05,
+      "t0_err_s": 1.728,
+      "p_cat_s": 1586.03389,
+      "p_cat_err_s": 0.00044,
+      "t0_calendar_utc": "2019-05-31",
+      "table7_chimera_night_utc": "2020-07-15",
+      "cycles_between_t0_and_2020_night": 22367,
+      "propagated_sigma_2020_s": 9.84,
+      "citation": "Burdge et al. 2020 (ApJ 905, 32, Tables 3 & 7; arXiv:2009.02567)",
+      "notes": "Table 3 T0 epoch is 2019-05-31 (MJD 58634.41086), whereas Table 7 lists the CHIMERA night as 2020-07-15 (dark-sky Palomar cycles 22378-22390 at 04:42-09:59 UTC; cycle 22367 falls in Palomar daytime). Propagated uncertainty sqrt((N*sigma_P)^2 + sigma_T0^2) = 9.99 s; treated strictly as a propagation diagnostic, not as a confirmed external epoch anchor, pending the original CHIMERA light curve or mid-time.",
+      "dark_sky_palomar_cycles_2020_07_15": [
+        22378,
+        22390
+      ]
+    },
+    "ZTF_J1901_5309": {
+      "instrument": "Palomar 200-in / CHIMERA",
+      "t0_bjd_tdb_mjd": 58703.3738042,
+      "t0_err_days": 3.1e-06,
+      "t0_err_s": 0.26784,
+      "p_cat_s": 2436.10817,
+      "p_cat_err_s": 0.00093,
+      "citation": "Burdge et al. 2020 (ApJ 905, 32, Table 3) / Coughlin et al. 2020",
+      "notes": "CHIMERA high-speed eclipse mid-time."
+    },
+    "ZTF_J0538_1953": {
+      "instrument": "GTC / HiPERCAM",
+      "t0_bjd_tdb_mjd": 58734.23560684,
+      "t0_err_days": 4.9e-07,
+      "t0_err_s": 0.042336,
+      "p_cat_s": 866.60331,
+      "p_cat_err_s": 0.00016,
+      "citation": "Burdge et al. 2020 (ApJ 905, 32, Table 3; arXiv:2009.02567)",
+      "notes": "GTC HiPERCAM high-speed primary eclipse mid-time (program GTC01-18AGHIP)."
+    }
+  },
+  "j0538_cmo2025_minima": {
+    "citation": "Antipin et al. 2025 (arXiv:2511.01651, Table 3, 2.5-m CMO SAI MSU, Rc filter)",
+    "published_eq2_pd_e12": -11.6,
+    "published_eq2_pd_err_e12": 2.2,
+    "gtc_2612_28502_note": "Wu et al. (Dec 2026, arXiv:2612.28502) additionally extract 3 primary eclipse times from archival GTC/HiPERCAM (GTC01-18AGHIP) and derive a 26 s 95% LTTE bound across 11 minima, but do not tabulate those 3 individual GTC mid-times; our out-of-sample check uses the 8 tabulated CMO Table 3 minima plus the published Burdge+2020 GTC/HiPERCAM T0 without duplicating timings.",
+    "minima": [
+      {
+        "bjd_tdb": 2460416.235836,
+        "err_days": 3.01e-05,
+        "oc_pub_days": -3.107e-05,
+        "epoch": -25327
+      },
+      {
+        "bjd_tdb": 2460417.2388316,
+        "err_days": 4.29e-05,
+        "oc_pub_days": -4.706e-05,
+        "epoch": -25227
+      },
+      {
+        "bjd_tdb": 2460584.4810329,
+        "err_days": 7.5e-06,
+        "oc_pub_days": -1.094e-05,
+        "epoch": -8553
+      },
+      {
+        "bjd_tdb": 2460624.4410153,
+        "err_days": 6.9e-06,
+        "oc_pub_days": 2.9e-07,
+        "epoch": -4569
+      },
+      {
+        "bjd_tdb": 2460670.2686151,
+        "err_days": 7.4e-06,
+        "oc_pub_days": 1.5e-07,
+        "epoch": 0
+      },
+      {
+        "bjd_tdb": 2460704.2907625,
+        "err_days": 4.6e-06,
+        "oc_pub_days": -5.94e-06,
+        "epoch": 3392
+      },
+      {
+        "bjd_tdb": 2460941.5029679,
+        "err_days": 7.6e-06,
+        "oc_pub_days": -4.393e-05,
+        "epoch": 27042
+      },
+      {
+        "bjd_tdb": 2460952.5561528,
+        "err_days": 6.9e-06,
+        "oc_pub_days": -4.686e-05,
+        "epoch": 28144
+      }
+    ],
+    "time_scale_note": "Antipin et al. (2025, arXiv:2511.01651 Table 3) label the column 'Barycentric JD' without explicitly specifying TDB vs UTC; treated here as BJD_TDB, with sub-second zero-point interpretation conditional on confirming scale with the authors."
+  },
+  "j0651_literature_benchmarks": {
+    "hermes2012": {
+      "pd_e12": -9.8,
+      "pd_err_e12": 2.8,
+      "citation": "Hermes et al. 2012 (ApJL 757, L21; arXiv:1208.5051, eclipse timing)"
+    },
+    "brown2026_epoch_oc": {
+      "pd_e12": -9.2,
+      "pd_err_e12": 0.15,
+      "citation": "Brown, Parmar & Kilic (Dec 2026; arXiv:2612.25616 Table 2, 8 epochs MMT RV O-C)"
+    },
+    "brown2026_global_rv_excl_ep4": {
+      "pd_e12": -9.2,
+      "pd_err_e12": 0.06,
+      "pivot_bjd_tdb": 2457753.375617,
+      "pivot_period_s": 765.2048862,
+      "pivot_period_err_s": 3.6e-06,
+      "citation": "Brown, Parmar & Kilic (Dec 2026; arXiv:2612.25616 Table 2 & Section 3.5, global Bayesian RV fit excluding epoch 4)"
+    }
+  }
+}

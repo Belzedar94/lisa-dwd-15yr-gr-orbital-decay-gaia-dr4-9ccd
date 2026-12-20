@@ -1,0 +1,153 @@
+{
+  "checked_utc": "2026-12-20T15:29:33Z",
+  "ads_status": "UNAVAILABLE (novelty assessment provisional pending full NASA ADS verification)",
+  "skydex_origin_main_sha": "9c08f86e6382fd203a23bc6a66301b5d30b0c4bc",
+  "skydex_prs_inspected": 114,
+  "skydex_open_prs": 14,
+  "targets": {
+    "ZTF_J0722_1839": {
+      "name": "ZTF J0722-1839",
+      "skydex_git_hits": 0,
+      "skydex_git_files": [],
+      "skydex_pr_hits": 0,
+      "zenodo_hits": 0,
+      "zenodo_titles": [],
+      "arxiv_hits": 0,
+      "arxiv_ids": [],
+      "published_dPdt_overlap": false
+    },
+    "ZTF_J2029_1534": {
+      "name": "ZTF J2029+1534",
+      "skydex_git_hits": 0,
+      "skydex_git_files": [],
+      "skydex_pr_hits": 0,
+      "zenodo_hits": 0,
+      "zenodo_titles": [],
+      "arxiv_hits": 0,
+      "arxiv_ids": [],
+      "published_dPdt_overlap": false
+    },
+    "ZTF_J1749_0924": {
+      "name": "ZTF J1749+0924",
+      "skydex_git_hits": 0,
+      "skydex_git_files": [],
+      "skydex_pr_hits": 0,
+      "zenodo_hits": 0,
+      "zenodo_titles": [],
+      "arxiv_hits": 0,
+      "arxiv_ids": [],
+      "published_dPdt_overlap": false
+    },
+    "ZTF_J1901_5309": {
+      "name": "ZTF J1901+5309",
+      "skydex_git_hits": 3,
+      "skydex_git_files": [
+        "FETCH_HEAD:findings/code/ztf-three-ellipsoidal-compact-binaries/benchmarks.csv"
+      ],
+      "skydex_pr_hits": 0,
+      "zenodo_hits": 0,
+      "zenodo_titles": [],
+      "arxiv_hits": 1,
+      "arxiv_ids": [
+        "2004.00456v1"
+      ],
+      "published_dPdt_overlap": false
+    },
+    "ZTF_J0538_1953": {
+      "name": "ZTF J0538+1953",
+      "skydex_git_hits": 0,
+      "skydex_git_files": [],
+      "skydex_pr_hits": 0,
+      "zenodo_hits": 1,
+      "zenodo_titles": [
+        "An All-Sky 91,515-Star Gaia DR4 Census of Short-Timescale Blue Compact Variables: A 67.2-Minute Double-Eclipsing HW Vir Binary, an Ellipsoidal sdB+WD Candidate, and an Isolated ZZ Ceti Pulsator"
+      ],
+      "arxiv_hits": 1,
+      "arxiv_ids": [
+        "2511.01651v1"
+      ],
+      "published_dPdt_overlap": true
+    },
+    "ZTF_J0643_0318": {
+      "name": "ZTF J0643+0318",
+      "skydex_git_hits": 0,
+      "skydex_git_files": [],
+      "skydex_pr_hits": 0,
+      "zenodo_hits": 0,
+      "zenodo_titles": [],
+      "arxiv_hits": 0,
+      "arxiv_ids": [],
+      "published_dPdt_overlap": false
+    },
+    "Gaia22ayj": {
+      "name": "Gaia22ayj",
+      "skydex_git_hits": 0,
+      "skydex_git_files": [],
+      "skydex_pr_hits": 0,
+      "zenodo_hits": 0,
+      "zenodo_titles": [],
+      "arxiv_hits": 2,
+      "arxiv_ids": [
+        "2203.13975v1",
+        "2501.01490v1"
+      ],
+      "published_dPdt_overlap": true
+    },
+    "ZTF_J1539_5027": {
+      "name": "ZTF J1539+5027",
+      "skydex_git_hits": 5,
+      "skydex_git_files": [
+        "FETCH_HEAD:findings/code/ztf-three-ellipsoidal-compact-binaries/benchmarks.csv",
+        "FETCH_HEAD:findings/spherex-dr1-realtime-variable-ice-protostars.md",
+        "FETCH_HEAD:findings/spherex-euclid-j042312-wd-ultracool-dust.md",
+        "FETCH_HEAD:findings/white-dwarf-pairs-gw-decay-factor-21-correction.md"
+      ],
+      "skydex_pr_hits": 0,
+      "zenodo_hits": 1,
+      "zenodo_titles": [
+        "ZTF J1539+5027: Separation, Chirp Mass and Gravitational-Wave Inspiral Budget for a Seven-Minute Double White Dwarf"
+      ],
+      "arxiv_hits": 3,
+      "arxiv_ids": [
+        "2208.10831v2",
+        "2208.00863v2",
+        "2010.03555v2"
+      ],
+      "published_dPdt_overlap": true
+    },
+    "SDSS_J0651_2844": {
+      "name": "SDSS J0651+2844",
+      "skydex_git_hits": 2,
+      "skydex_git_files": [
+        "FETCH_HEAD:findings/followups/fashi-zoa-465-galaxies/code/unqueried-catalogue-crossmatch/tables/per_object_matches.csv",
+        "FETCH_HEAD:findings/white-dwarf-pairs-gw-decay-factor-21-correction.md"
+      ],
+      "skydex_pr_hits": 0,
+      "zenodo_hits": 1,
+      "zenodo_titles": [
+        "SDSS J0651+2844: Eclipse-Timing Decay, Chirp Mass and Merger Budget for a 12.75-Minute Pair"
+      ],
+      "arxiv_hits": 3,
+      "arxiv_ids": [
+        "1504.00007v1",
+        "2208.00863v2",
+        "1211.0624v2"
+      ],
+      "published_dPdt_overlap": true
+    },
+    "PTF_J0533_0209": {
+      "name": "PTF J0533+0209",
+      "skydex_git_hits": 0,
+      "skydex_git_files": [],
+      "skydex_pr_hits": 0,
+      "zenodo_hits": 0,
+      "zenodo_titles": [],
+      "arxiv_hits": 2,
+      "arxiv_ids": [
+        "2111.10069v1",
+        "1910.11389v2"
+      ],
+      "published_dPdt_overlap": true
+    }
+  }
+}

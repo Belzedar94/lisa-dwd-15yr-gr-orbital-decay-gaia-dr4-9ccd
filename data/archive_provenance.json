@@ -1,0 +1,330 @@
+{
+  "ztf_query": "IRSA ZTF DR24 lightcurve API (cone radius 2 arcsec, bands zg+zr; cuts: catflags==0, 0<magerr<0.5, exptime>0, normalized flux < 1.50 [2.50 Gaia22ayj], >=20 rows/band)",
+  "gaia_dr4_query": "ESA Gaia Archive DataLink (DATA_STRUCTURE=DATAMODEL_GAIA, RELEASE='Gaia DR4', RETRIEVAL_TYPE=EPOCH_PHOTOMETRY and EPOCH_PHOTOMETRY_CCD, FORMAT=csv)",
+  "ps1_query": "MAST Pan-STARRS1 DR2 detection catalog (2 arcsec for 8 R1 targets; 3 arcsec filtered to dominant objID for J0651 & Gaia22ayj; cuts: filterID in {1,2,3} [g,r,i], psfQfPerfect>0.85, psfFlux>0, psfFluxErr/psfFlux<0.45)",
+  "may2015_obmt_window": {
+    "decoding_formula": "obmt_rev = (int(transit_id) >> 17) * 204800e-9 / 21600.0",
+    "obmt_min": 2227.8,
+    "obmt_max": 2242.7,
+    "affected_transits_total": 0,
+    "nearest_transits_note": "ZTF J1901+5309 has two transits at OBMT 2253.800 and 2254.096 (outside [2227.8, 2242.7])."
+  },
+  "total_final_observations_full": {
+    "ztf": 13996,
+    "gaia_dr4": 699,
+    "ps1": 323,
+    "grand_total": 15018
+  },
+  "targets": {
+    "ZTF_J0722_1839": {
+      "name": "ZTF J0722-1839",
+      "gaia_dr4_source_id": 2931430078489330944,
+      "ztf_csv_rows": 678,
+      "ztf_after_quality_cuts": 678,
+      "ztf_excluded_by_flux_cap": 0,
+      "ztf_final_fit_rows": 678,
+      "ztf_final_by_filter": {
+        "zg": 230,
+        "zr": 448
+      },
+      "ztf_zi_irsa_audit": {
+        "raw_zi": 16,
+        "clean_zi": 16
+      },
+      "gaia_dr4_transits_valid_g": 102,
+      "gaia_dr4_af_ccds_valid_total": 893,
+      "gaia_dr4_clean_af_flags_transits": 61,
+      "gaia_dr4_af_to_g_max_rel_err": 5.83799e-08,
+      "gaia_dr4_may2015_obmt_affected": 0,
+      "ps1_csv_rows": 60,
+      "ps1_dominant_objid": "85611105895350151",
+      "ps1_clean_gri_rows": 29,
+      "ps1_final_fit_rows": 29,
+      "ps1_clean_gri_by_filter": {
+        "1": 11,
+        "3": 9,
+        "2": 9
+      },
+      "ps1_status": "PRIMARY_INCLUDED (dominant objID=85611105895350151)"
+    },
+    "ZTF_J2029_1534": {
+      "name": "ZTF J2029+1534",
+      "gaia_dr4_source_id": 1805551543400732544,
+      "ztf_csv_rows": 1056,
+      "ztf_after_quality_cuts": 1055,
+      "ztf_excluded_by_flux_cap": 16,
+      "ztf_final_fit_rows": 1039,
+      "ztf_final_by_filter": {
+        "zg": 461,
+        "zr": 578
+      },
+      "ztf_zi_irsa_audit": {
+        "raw_zi": 35,
+        "clean_zi": 35
+      },
+      "gaia_dr4_transits_valid_g": 44,
+      "gaia_dr4_af_ccds_valid_total": 377,
+      "gaia_dr4_clean_af_flags_transits": 26,
+      "gaia_dr4_af_to_g_max_rel_err": 6.036563e-08,
+      "gaia_dr4_may2015_obmt_affected": 0,
+      "ps1_csv_rows": 24,
+      "ps1_dominant_objid": "126693073428780744",
+      "ps1_clean_gri_rows": 20,
+      "ps1_final_fit_rows": 20,
+      "ps1_clean_gri_by_filter": {
+        "3": 9,
+        "1": 4,
+        "2": 7
+      },
+      "ps1_status": "PRIMARY_INCLUDED (dominant objID=126693073428780744)"
+    },
+    "ZTF_J1749_0924": {
+      "name": "ZTF J1749+0924",
+      "gaia_dr4_source_id": 4488756396492138880,
+      "ztf_csv_rows": 2051,
+      "ztf_after_quality_cuts": 2049,
+      "ztf_excluded_by_flux_cap": 24,
+      "ztf_final_fit_rows": 2025,
+      "ztf_final_by_filter": {
+        "zg": 761,
+        "zr": 1264
+      },
+      "ztf_zi_irsa_audit": {
+        "raw_zi": 0,
+        "clean_zi": 0
+      },
+      "gaia_dr4_transits_valid_g": 52,
+      "gaia_dr4_af_ccds_valid_total": 456,
+      "gaia_dr4_clean_af_flags_transits": 39,
+      "gaia_dr4_af_to_g_max_rel_err": 7.140588e-08,
+      "gaia_dr4_may2015_obmt_affected": 0,
+      "ps1_csv_rows": 51,
+      "ps1_dominant_objid": "119292674803981331",
+      "ps1_clean_gri_rows": 43,
+      "ps1_final_fit_rows": 43,
+      "ps1_clean_gri_by_filter": {
+        "3": 20,
+        "1": 9,
+        "2": 14
+      },
+      "ps1_status": "PRIMARY_INCLUDED (dominant objID=119292674803981331)"
+    },
+    "ZTF_J1901_5309": {
+      "name": "ZTF J1901+5309",
+      "gaia_dr4_source_id": 2134541781964072320,
+      "ztf_csv_rows": 4872,
+      "ztf_after_quality_cuts": 4534,
+      "ztf_excluded_by_flux_cap": 0,
+      "ztf_final_fit_rows": 4534,
+      "ztf_final_by_filter": {
+        "zg": 2161,
+        "zr": 2373
+      },
+      "ztf_zi_irsa_audit": {
+        "raw_zi": 253,
+        "clean_zi": 253
+      },
+      "gaia_dr4_transits_valid_g": 84,
+      "gaia_dr4_af_ccds_valid_total": 721,
+      "gaia_dr4_clean_af_flags_transits": 53,
+      "gaia_dr4_af_to_g_max_rel_err": 7.96764e-08,
+      "gaia_dr4_may2015_obmt_affected": 0,
+      "ps1_csv_rows": 68,
+      "ps1_dominant_objid": "171792853559000466",
+      "ps1_clean_gri_rows": 39,
+      "ps1_final_fit_rows": 39,
+      "ps1_clean_gri_by_filter": {
+        "1": 12,
+        "3": 15,
+        "2": 12
+      },
+      "ps1_status": "PRIMARY_INCLUDED (dominant objID=171792853559000466)"
+    },
+    "ZTF_J0538_1953": {
+      "name": "ZTF J0538+1953",
+      "gaia_dr4_source_id": 3402486457838073728,
+      "ztf_csv_rows": 675,
+      "ztf_after_quality_cuts": 674,
+      "ztf_excluded_by_flux_cap": 1,
+      "ztf_final_fit_rows": 673,
+      "ztf_final_by_filter": {
+        "zg": 167,
+        "zr": 506
+      },
+      "ztf_zi_irsa_audit": {
+        "raw_zi": 0,
+        "clean_zi": 0
+      },
+      "gaia_dr4_transits_valid_g": 66,
+      "gaia_dr4_af_ccds_valid_total": 576,
+      "gaia_dr4_clean_af_flags_transits": 42,
+      "gaia_dr4_af_to_g_max_rel_err": 9.235522e-08,
+      "gaia_dr4_may2015_obmt_affected": 0,
+      "ps1_csv_rows": 39,
+      "ps1_dominant_objid": "131860845113471532",
+      "ps1_clean_gri_rows": 18,
+      "ps1_final_fit_rows": 18,
+      "ps1_clean_gri_by_filter": {
+        "1": 1,
+        "2": 14,
+        "3": 3
+      },
+      "ps1_status": "PRIMARY_INCLUDED (dominant objID=131860845113471532)"
+    },
+    "ZTF_J1539_5027": {
+      "name": "ZTF J1539+5027",
+      "gaia_dr4_source_id": 1402814555998561280,
+      "ztf_csv_rows": 1578,
+      "ztf_after_quality_cuts": 1577,
+      "ztf_excluded_by_flux_cap": 7,
+      "ztf_final_fit_rows": 1570,
+      "ztf_final_by_filter": {
+        "zg": 860,
+        "zr": 710
+      },
+      "ztf_zi_irsa_audit": {
+        "raw_zi": 24,
+        "clean_zi": 24
+      },
+      "gaia_dr4_transits_valid_g": 58,
+      "gaia_dr4_af_ccds_valid_total": 497,
+      "gaia_dr4_clean_af_flags_transits": 33,
+      "gaia_dr4_af_to_g_max_rel_err": 9.174108e-08,
+      "gaia_dr4_may2015_obmt_affected": 0,
+      "ps1_csv_rows": 44,
+      "ps1_dominant_objid": "168552348840033677",
+      "ps1_clean_gri_rows": 35,
+      "ps1_final_fit_rows": 35,
+      "ps1_clean_gri_by_filter": {
+        "1": 10,
+        "2": 11,
+        "3": 14
+      },
+      "ps1_status": "PRIMARY_INCLUDED (dominant objID=168552348840033677)"
+    },
+    "SDSS_J0651_2844": {
+      "name": "SDSS J0651+2844",
+      "gaia_dr4_source_id": 887586156003183744,
+      "ztf_csv_rows": 1263,
+      "ztf_after_quality_cuts": 1263,
+      "ztf_excluded_by_flux_cap": 1,
+      "ztf_final_fit_rows": 1262,
+      "ztf_final_by_filter": {
+        "zg": 375,
+        "zr": 887
+      },
+      "ztf_zi_irsa_audit": {
+        "raw_zi": 77,
+        "clean_zi": 77
+      },
+      "gaia_dr4_transits_valid_g": 60,
+      "gaia_dr4_af_ccds_valid_total": 520,
+      "gaia_dr4_clean_af_flags_transits": 36,
+      "gaia_dr4_af_to_g_max_rel_err": 7.691846e-08,
+      "gaia_dr4_may2015_obmt_affected": 0,
+      "ps1_csv_rows": 72,
+      "ps1_dominant_objid": "142481028889298349",
+      "ps1_clean_gri_rows": 50,
+      "ps1_final_fit_rows": 50,
+      "ps1_clean_gri_by_filter": {
+        "1": 14,
+        "3": 14,
+        "2": 22
+      },
+      "ps1_status": "PRIMARY_INCLUDED (50 clean gri on dominant objID=142481028889298349; 1 stray neighbor row 142481028891828848 excluded)"
+    },
+    "PTF_J0533_0209": {
+      "name": "PTF J0533+0209",
+      "gaia_dr4_source_id": 3223663226718611328,
+      "ztf_csv_rows": 884,
+      "ztf_after_quality_cuts": 884,
+      "ztf_excluded_by_flux_cap": 0,
+      "ztf_final_fit_rows": 884,
+      "ztf_final_by_filter": {
+        "zg": 425,
+        "zr": 459
+      },
+      "ztf_zi_irsa_audit": {
+        "raw_zi": 0,
+        "clean_zi": 0
+      },
+      "gaia_dr4_transits_valid_g": 56,
+      "gaia_dr4_af_ccds_valid_total": 482,
+      "gaia_dr4_clean_af_flags_transits": 37,
+      "gaia_dr4_af_to_g_max_rel_err": 6.982507e-08,
+      "gaia_dr4_may2015_obmt_affected": 0,
+      "ps1_csv_rows": 80,
+      "ps1_dominant_objid": "110580833836074313",
+      "ps1_clean_gri_rows": 53,
+      "ps1_final_fit_rows": 53,
+      "ps1_clean_gri_by_filter": {
+        "1": 13,
+        "2": 10,
+        "3": 30
+      },
+      "ps1_status": "PRIMARY_INCLUDED (dominant objID=110580833836074313)"
+    },
+    "Gaia22ayj": {
+      "name": "Gaia22ayj",
+      "gaia_dr4_source_id": 5697000580270393088,
+      "ztf_csv_rows": 359,
+      "ztf_after_quality_cuts": 359,
+      "ztf_excluded_by_flux_cap": 0,
+      "ztf_final_fit_rows": 359,
+      "ztf_final_by_filter": {
+        "zg": 80,
+        "zr": 279
+      },
+      "ztf_zi_irsa_audit": {
+        "raw_zi": 0,
+        "clean_zi": 0
+      },
+      "gaia_dr4_transits_valid_g": 95,
+      "gaia_dr4_af_ccds_valid_total": 829,
+      "gaia_dr4_clean_af_flags_transits": 61,
+      "gaia_dr4_af_to_g_max_rel_err": 9.901928e-08,
+      "gaia_dr4_may2015_obmt_affected": 0,
+      "ps1_csv_rows": 62,
+      "ps1_dominant_objid": "80951263605706214",
+      "ps1_clean_gri_rows": 33,
+      "ps1_final_fit_rows": 0,
+      "ps1_clean_gri_by_filter": {
+        "1": 8,
+        "2": 9,
+        "3": 16
+      },
+      "ps1_status": "DIAGNOSTIC_ONLY (33 clean gri on objID=80951263605706214 evaluated in exploratory check; Z+G primary)"
+    },
+    "ZTF_J0643_0318": {
+      "name": "ZTF J0643+0318",
+      "gaia_dr4_source_id": 3127503757985172992,
+      "ztf_csv_rows": 973,
+      "ztf_after_quality_cuts": 972,
+      "ztf_excluded_by_flux_cap": 0,
+      "ztf_final_fit_rows": 972,
+      "ztf_final_by_filter": {
+        "zg": 388,
+        "zr": 584
+      },
+      "ztf_zi_irsa_audit": {
+        "raw_zi": 31,
+        "clean_zi": 31
+      },
+      "gaia_dr4_transits_valid_g": 82,
+      "gaia_dr4_af_ccds_valid_total": 719,
+      "gaia_dr4_clean_af_flags_transits": 64,
+      "gaia_dr4_af_to_g_max_rel_err": 9.671267e-08,
+      "gaia_dr4_may2015_obmt_affected": 0,
+      "ps1_csv_rows": 72,
+      "ps1_dominant_objid": "111961009032069607",
+      "ps1_clean_gri_rows": 36,
+      "ps1_final_fit_rows": 36,
+      "ps1_clean_gri_by_filter": {
+        "1": 18,
+        "2": 13,
+        "3": 5
+      },
+      "ps1_status": "PRIMARY_INCLUDED (dominant objID=111961009032069607)"
+    }
+  }
+}

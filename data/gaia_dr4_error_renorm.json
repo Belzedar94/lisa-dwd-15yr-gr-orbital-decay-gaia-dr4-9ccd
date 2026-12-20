@@ -1,0 +1,444 @@
+{
+  "description": "Official ESA Gaia DR4 coefficients for photometric error renormalisation (Gfov and Gccd).",
+  "source_url": "https://www.cosmos.esa.int/web/gaia/dr4-coefficients-for-photometric-error-renormalization",
+  "archive_zip_url": "https://anonftp.cosmos.esa.int/pub/GAIA_PUBLIC_DATA/Gaia_DR4/gaia-dr4-coefficients-for-photometric-error-renormalization.zip",
+  "credits": "ESA/Gaia/DPAC/CU5 (Saad Ahmed & Dafydd Wyn Evans; D. W. Evans et al., Gaia Data Release 4: Photometric calibrations and catalogue)",
+  "license": "Gaia data license (https://www.cosmos.esa.int/web/gaia-users/license)",
+  "formula": "sigma_eff = sqrt(sigma_catalog^2 + AdditionalFluxError(mag_bin)^2) in Gaia flux units (e-/s)",
+  "AdditionalErrorsGfov": [
+    {
+      "mag_mid": 3.25,
+      "mag_lo": 3.0,
+      "mag_hi": 3.5,
+      "additional_flux_error": 9645255.810758168
+    },
+    {
+      "mag_mid": 3.75,
+      "mag_lo": 3.5,
+      "mag_hi": 4.0,
+      "additional_flux_error": 4716708.355761075
+    },
+    {
+      "mag_mid": 4.25,
+      "mag_lo": 4.0,
+      "mag_hi": 4.5,
+      "additional_flux_error": 2091572.5925798214
+    },
+    {
+      "mag_mid": 4.75,
+      "mag_lo": 4.5,
+      "mag_hi": 5.0,
+      "additional_flux_error": 1293194.0784190707
+    },
+    {
+      "mag_mid": 5.25,
+      "mag_lo": 5.0,
+      "mag_hi": 5.5,
+      "additional_flux_error": 943889.2502806585
+    },
+    {
+      "mag_mid": 5.75,
+      "mag_lo": 5.5,
+      "mag_hi": 6.0,
+      "additional_flux_error": 252593.1427343996
+    },
+    {
+      "mag_mid": 6.25,
+      "mag_lo": 6.0,
+      "mag_hi": 6.5,
+      "additional_flux_error": 132208.54792472607
+    },
+    {
+      "mag_mid": 6.75,
+      "mag_lo": 6.5,
+      "mag_hi": 7.0,
+      "additional_flux_error": 68155.37522644721
+    },
+    {
+      "mag_mid": 7.25,
+      "mag_lo": 7.0,
+      "mag_hi": 7.5,
+      "additional_flux_error": 42074.36704381743
+    },
+    {
+      "mag_mid": 7.75,
+      "mag_lo": 7.5,
+      "mag_hi": 8.0,
+      "additional_flux_error": 23574.280923968043
+    },
+    {
+      "mag_mid": 8.25,
+      "mag_lo": 8.0,
+      "mag_hi": 8.5,
+      "additional_flux_error": 16118.597314836928
+    },
+    {
+      "mag_mid": 8.75,
+      "mag_lo": 8.5,
+      "mag_hi": 9.0,
+      "additional_flux_error": 9553.613515086698
+    },
+    {
+      "mag_mid": 9.25,
+      "mag_lo": 9.0,
+      "mag_hi": 9.5,
+      "additional_flux_error": 4747.740277251551
+    },
+    {
+      "mag_mid": 9.75,
+      "mag_lo": 9.5,
+      "mag_hi": 10.0,
+      "additional_flux_error": 2809.869892268729
+    },
+    {
+      "mag_mid": 10.25,
+      "mag_lo": 10.0,
+      "mag_hi": 10.5,
+      "additional_flux_error": 1814.9310326429415
+    },
+    {
+      "mag_mid": 10.75,
+      "mag_lo": 10.5,
+      "mag_hi": 11.0,
+      "additional_flux_error": 1061.5969077913287
+    },
+    {
+      "mag_mid": 11.25,
+      "mag_lo": 11.0,
+      "mag_hi": 11.5,
+      "additional_flux_error": 1028.5757794541407
+    },
+    {
+      "mag_mid": 11.75,
+      "mag_lo": 11.5,
+      "mag_hi": 12.0,
+      "additional_flux_error": 523.8249944506883
+    },
+    {
+      "mag_mid": 12.25,
+      "mag_lo": 12.0,
+      "mag_hi": 12.5,
+      "additional_flux_error": 194.4165612792375
+    },
+    {
+      "mag_mid": 12.75,
+      "mag_lo": 12.5,
+      "mag_hi": 13.0,
+      "additional_flux_error": 128.5611023080421
+    },
+    {
+      "mag_mid": 13.25,
+      "mag_lo": 13.0,
+      "mag_hi": 13.5,
+      "additional_flux_error": 119.87180265134442
+    },
+    {
+      "mag_mid": 13.75,
+      "mag_lo": 13.5,
+      "mag_hi": 14.0,
+      "additional_flux_error": 74.29304367013268
+    },
+    {
+      "mag_mid": 14.25,
+      "mag_lo": 14.0,
+      "mag_hi": 14.5,
+      "additional_flux_error": 48.70659663896042
+    },
+    {
+      "mag_mid": 14.75,
+      "mag_lo": 14.5,
+      "mag_hi": 15.0,
+      "additional_flux_error": 32.87557006144297
+    },
+    {
+      "mag_mid": 15.25,
+      "mag_lo": 15.0,
+      "mag_hi": 15.5,
+      "additional_flux_error": 21.653834493477053
+    },
+    {
+      "mag_mid": 15.75,
+      "mag_lo": 15.5,
+      "mag_hi": 16.0,
+      "additional_flux_error": 15.204437734228666
+    },
+    {
+      "mag_mid": 16.25,
+      "mag_lo": 16.0,
+      "mag_hi": 16.5,
+      "additional_flux_error": 10.962081930866505
+    },
+    {
+      "mag_mid": 16.75,
+      "mag_lo": 16.5,
+      "mag_hi": 17.0,
+      "additional_flux_error": 8.4636977620196
+    },
+    {
+      "mag_mid": 17.25,
+      "mag_lo": 17.0,
+      "mag_hi": 17.5,
+      "additional_flux_error": 6.475414239481557
+    },
+    {
+      "mag_mid": 17.75,
+      "mag_lo": 17.5,
+      "mag_hi": 18.0,
+      "additional_flux_error": 5.200674082015456
+    },
+    {
+      "mag_mid": 18.25,
+      "mag_lo": 18.0,
+      "mag_hi": 18.5,
+      "additional_flux_error": 4.148229870726583
+    },
+    {
+      "mag_mid": 18.75,
+      "mag_lo": 18.5,
+      "mag_hi": 19.0,
+      "additional_flux_error": 3.430151796187501
+    },
+    {
+      "mag_mid": 19.25,
+      "mag_lo": 19.0,
+      "mag_hi": 19.5,
+      "additional_flux_error": 2.7467751609754334
+    },
+    {
+      "mag_mid": 19.75,
+      "mag_lo": 19.5,
+      "mag_hi": 20.0,
+      "additional_flux_error": 2.316776725327132
+    },
+    {
+      "mag_mid": 20.25,
+      "mag_lo": 20.0,
+      "mag_hi": 20.5,
+      "additional_flux_error": 2.0678802363461974
+    },
+    {
+      "mag_mid": 20.75,
+      "mag_lo": 20.5,
+      "mag_hi": 21.0,
+      "additional_flux_error": 1.8111288420435656
+    }
+  ],
+  "AdditionalErrorsGccd": [
+    {
+      "mag_mid": 3.25,
+      "mag_lo": 3.0,
+      "mag_hi": 3.5,
+      "additional_flux_error": 12133800.016486317
+    },
+    {
+      "mag_mid": 3.75,
+      "mag_lo": 3.5,
+      "mag_hi": 4.0,
+      "additional_flux_error": 6700629.1098390175
+    },
+    {
+      "mag_mid": 4.25,
+      "mag_lo": 4.0,
+      "mag_hi": 4.5,
+      "additional_flux_error": 3985997.3000381263
+    },
+    {
+      "mag_mid": 4.75,
+      "mag_lo": 4.5,
+      "mag_hi": 5.0,
+      "additional_flux_error": 2071636.6524399826
+    },
+    {
+      "mag_mid": 5.25,
+      "mag_lo": 5.0,
+      "mag_hi": 5.5,
+      "additional_flux_error": 1099262.0225192655
+    },
+    {
+      "mag_mid": 5.75,
+      "mag_lo": 5.5,
+      "mag_hi": 6.0,
+      "additional_flux_error": 263191.8140926978
+    },
+    {
+      "mag_mid": 6.25,
+      "mag_lo": 6.0,
+      "mag_hi": 6.5,
+      "additional_flux_error": 183287.08307210464
+    },
+    {
+      "mag_mid": 6.75,
+      "mag_lo": 6.5,
+      "mag_hi": 7.0,
+      "additional_flux_error": 94827.3671155417
+    },
+    {
+      "mag_mid": 7.25,
+      "mag_lo": 7.0,
+      "mag_hi": 7.5,
+      "additional_flux_error": 55921.748844507194
+    },
+    {
+      "mag_mid": 7.75,
+      "mag_lo": 7.5,
+      "mag_hi": 8.0,
+      "additional_flux_error": 30549.949116574957
+    },
+    {
+      "mag_mid": 8.25,
+      "mag_lo": 8.0,
+      "mag_hi": 8.5,
+      "additional_flux_error": 18839.575273072995
+    },
+    {
+      "mag_mid": 8.75,
+      "mag_lo": 8.5,
+      "mag_hi": 9.0,
+      "additional_flux_error": 10170.753543636838
+    },
+    {
+      "mag_mid": 9.25,
+      "mag_lo": 9.0,
+      "mag_hi": 9.5,
+      "additional_flux_error": 5822.398614924592
+    },
+    {
+      "mag_mid": 9.75,
+      "mag_lo": 9.5,
+      "mag_hi": 10.0,
+      "additional_flux_error": 3418.5607895426333
+    },
+    {
+      "mag_mid": 10.25,
+      "mag_lo": 10.0,
+      "mag_hi": 10.5,
+      "additional_flux_error": 2109.992690804436
+    },
+    {
+      "mag_mid": 10.75,
+      "mag_lo": 10.5,
+      "mag_hi": 11.0,
+      "additional_flux_error": 1336.7862320931395
+    },
+    {
+      "mag_mid": 11.25,
+      "mag_lo": 11.0,
+      "mag_hi": 11.5,
+      "additional_flux_error": 876.921988407197
+    },
+    {
+      "mag_mid": 11.75,
+      "mag_lo": 11.5,
+      "mag_hi": 12.0,
+      "additional_flux_error": 504.74081097179015
+    },
+    {
+      "mag_mid": 12.25,
+      "mag_lo": 12.0,
+      "mag_hi": 12.5,
+      "additional_flux_error": 259.02925185107745
+    },
+    {
+      "mag_mid": 12.75,
+      "mag_lo": 12.5,
+      "mag_hi": 13.0,
+      "additional_flux_error": 164.53816684261608
+    },
+    {
+      "mag_mid": 13.25,
+      "mag_lo": 13.0,
+      "mag_hi": 13.5,
+      "additional_flux_error": 150.24120311916812
+    },
+    {
+      "mag_mid": 13.75,
+      "mag_lo": 13.5,
+      "mag_hi": 14.0,
+      "additional_flux_error": 99.3215837206308
+    },
+    {
+      "mag_mid": 14.25,
+      "mag_lo": 14.0,
+      "mag_hi": 14.5,
+      "additional_flux_error": 69.94247236943879
+    },
+    {
+      "mag_mid": 14.75,
+      "mag_lo": 14.5,
+      "mag_hi": 15.0,
+      "additional_flux_error": 48.97127743008443
+    },
+    {
+      "mag_mid": 15.25,
+      "mag_lo": 15.0,
+      "mag_hi": 15.5,
+      "additional_flux_error": 35.49708937649908
+    },
+    {
+      "mag_mid": 15.75,
+      "mag_lo": 15.5,
+      "mag_hi": 16.0,
+      "additional_flux_error": 25.92380281788289
+    },
+    {
+      "mag_mid": 16.25,
+      "mag_lo": 16.0,
+      "mag_hi": 16.5,
+      "additional_flux_error": 18.498921125233217
+    },
+    {
+      "mag_mid": 16.75,
+      "mag_lo": 16.5,
+      "mag_hi": 17.0,
+      "additional_flux_error": 14.153911114907135
+    },
+    {
+      "mag_mid": 17.25,
+      "mag_lo": 17.0,
+      "mag_hi": 17.5,
+      "additional_flux_error": 10.933116659381833
+    },
+    {
+      "mag_mid": 17.75,
+      "mag_lo": 17.5,
+      "mag_hi": 18.0,
+      "additional_flux_error": 9.092518719912464
+    },
+    {
+      "mag_mid": 18.25,
+      "mag_lo": 18.0,
+      "mag_hi": 18.5,
+      "additional_flux_error": 7.241258161890307
+    },
+    {
+      "mag_mid": 18.75,
+      "mag_lo": 18.5,
+      "mag_hi": 19.0,
+      "additional_flux_error": 6.115558966325309
+    },
+    {
+      "mag_mid": 19.25,
+      "mag_lo": 19.0,
+      "mag_hi": 19.5,
+      "additional_flux_error": 5.125521774016246
+    },
+    {
+      "mag_mid": 19.75,
+      "mag_lo": 19.5,
+      "mag_hi": 20.0,
+      "additional_flux_error": 4.103918014081547
+    },
+    {
+      "mag_mid": 20.25,
+      "mag_lo": 20.0,
+      "mag_hi": 20.5,
+      "additional_flux_error": 3.3796837448756247
+    },
+    {
+      "mag_mid": 20.75,
+      "mag_lo": 20.5,
+      "mag_hi": 21.0,
+      "additional_flux_error": 3.004152774814404
+    }
+  ]
+}
